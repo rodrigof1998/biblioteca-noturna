@@ -1,0 +1,221 @@
+// Ilustrações SVG em estilo neon, uma por capítulo.
+(function () {
+  const PINK = "#ff2e88", RED = "#ff3347", VIOLET = "#9b5cff", AMBER = "#ffb05c", INK = "#f3e9ee";
+  let uid = 0;
+
+  function rain(seed, n, color, op) {
+    let s = seed, out = "";
+    const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i < n; i++) {
+      const x = rnd() * 440 - 20, y = rnd() * 250, l = 10 + rnd() * 18;
+      out += `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x - l * 0.35).toFixed(1)}" y2="${(y + l).toFixed(1)}" stroke="${color}" stroke-opacity="${op}" stroke-width="1"/>`;
+    }
+    return out;
+  }
+  function stars(seed, n) {
+    let s = seed, out = "";
+    const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    for (let i = 0; i < n; i++) {
+      out += `<circle cx="${(rnd() * 400).toFixed(1)}" cy="${(rnd() * 140).toFixed(1)}" r="${(rnd() * 1.1 + 0.3).toFixed(2)}" fill="${INK}" opacity="${(rnd() * 0.6 + 0.2).toFixed(2)}"/>`;
+    }
+    return out;
+  }
+
+  function wrap(body, bgTop, bgBot, id) {
+    return `<svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+<defs>
+  <linearGradient id="bg${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${bgTop}"/><stop offset="1" stop-color="${bgBot}"/></linearGradient>
+  <filter id="g${id}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="G${id}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  <radialGradient id="v${id}" cx="0.5" cy="0.5" r="0.75"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.75"/></radialGradient>
+</defs>
+<rect width="400" height="250" fill="url(#bg${id})"/>
+${body.replace(/GLOW/g, `url(#g${id})`).replace(/HALO/g, `url(#G${id})`)}
+<rect width="400" height="250" fill="url(#v${id})"/>
+</svg>`;
+  }
+
+  const scenes = {
+    // 1 — porta da livraria à chuva, silhueta à porta
+    door: () => `
+${rain(7, 70, INK, 0.18)}
+<circle cx="330" cy="48" r="22" fill="${PINK}" opacity="0.25" filter="HALO"/>
+<path d="M342 30 a22 22 0 1 0 0 38 a17 17 0 1 1 0 -38z" fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<path d="M40 250 V90 L90 60 L140 90 V250 M140 250 V70 h120 V250 M260 250 V100 L300 80 L340 100 V250" fill="none" stroke="${INK}" stroke-opacity="0.25" stroke-width="1.2"/>
+<rect x="165" y="125" width="70" height="125" fill="${AMBER}" opacity="0.18" filter="HALO"/>
+<rect x="165" y="125" width="70" height="125" fill="none" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>
+<path d="M200 150 c-9 0 -12 8 -12 15 c0 6 3 10 5 12 l-10 6 c-6 4 -8 10 -8 20 v47 h50 v-47 c0 -10 -2 -16 -8 -20 l-10 -6 c2 -2 5 -6 5 -12 c0 -7 -3 -15 -12 -15z" fill="#07050a"/>
+<g transform="rotate(-4 200 104)"><rect x="160" y="92" width="80" height="22" rx="3" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<text x="200" y="108" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="13" letter-spacing="3" fill="${PINK}" filter="GLOW">LUA NOVA</text></g>
+<line x1="0" y1="249" x2="400" y2="249" stroke="${AMBER}" stroke-opacity="0.4"/>`,
+
+    // 2 — chave antiga e o gato de um olho
+    key: () => `
+${stars(3, 40)}
+<circle cx="140" cy="120" r="60" fill="${AMBER}" opacity="0.12" filter="HALO"/>
+<g fill="none" stroke="${AMBER}" stroke-width="2.4" filter="GLOW" stroke-linecap="round">
+  <circle cx="110" cy="120" r="30"/><circle cx="110" cy="120" r="14"/>
+  <path d="M96 106 l-10 -10 M124 106 l10 -10 M96 134 l-10 10 M124 134 l10 10"/>
+  <path d="M140 120 H290 M250 120 v22 h10 v-14 h10 v18 h10 v-26"/>
+</g>
+<g transform="translate(318 150)">
+  <path d="M0 60 c0 -22 6 -36 20 -42 l-6 -18 l14 10 h12 l14 -10 l-6 18 c14 6 20 20 20 42z" fill="#07050a" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.4"/>
+  <path d="M68 58 c18 -2 22 -18 10 -26" fill="none" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.4"/>
+  <circle cx="42" cy="30" r="3" fill="${PINK}" filter="GLOW"/>
+  <path d="M22 28 l8 4 M22 32 l8 -4" stroke="${INK}" stroke-opacity="0.6" stroke-width="1.2"/>
+</g>`,
+
+    // 3 — máscara, vidro estilhaçado e champanhe
+    mask: () => `
+<g stroke="${INK}" stroke-opacity="0.25" stroke-width="1">
+  <path d="M300 70 L400 20 M300 70 L400 90 M300 70 L360 0 M300 70 L400 160 M300 70 L250 0 M300 70 L230 140 M300 70 L330 180"/>
+  <path d="M270 55 L320 40 L345 85 L310 110 L265 95z" fill="none"/>
+</g>
+<circle cx="170" cy="125" r="80" fill="${PINK}" opacity="0.10" filter="HALO"/>
+<path d="M80 115 C100 80 150 85 170 110 C190 85 240 80 260 115 C245 150 205 160 170 135 C135 160 95 150 80 115z" fill="#0b070d" stroke="${PINK}" stroke-width="2.4" filter="GLOW"/>
+<path d="M110 115 c10 -10 30 -10 38 4 c-12 10 -28 8 -38 -4z M192 119 c8 -14 28 -14 38 -4 c-10 12 -26 14 -38 4z" fill="#000" stroke="${PINK}" stroke-width="1.6"/>
+<path d="M260 115 c20 -10 30 -30 26 -55 M262 112 c26 4 40 -8 48 -24" fill="none" stroke="${VIOLET}" stroke-width="1.6" filter="GLOW"/>
+<g fill="none" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"><path d="M62 160 l-14 40 h28 z M62 200 v30 M48 232 h28"/></g>
+<circle cx="58" cy="180" r="1.6" fill="${AMBER}"/><circle cx="64" cy="172" r="1.2" fill="${AMBER}"/>`,
+
+    // 4 — janela à chuva, vela, relâmpago
+    window: () => `
+${rain(19, 50, INK, 0.12)}
+<path d="M120 250 V90 a80 80 0 0 1 160 0 V250" fill="#0a0a16" stroke="${VIOLET}" stroke-width="2.2" filter="GLOW"/>
+<path d="M200 10 V250 M120 140 H280" stroke="${VIOLET}" stroke-opacity="0.6" stroke-width="1.4"/>
+<path d="M240 30 l-16 40 h12 l-14 38" fill="none" stroke="${INK}" stroke-width="1.6" filter="GLOW" opacity="0.8"/>
+${rain(41, 30, VIOLET, 0.35).replace(/<line/g, '<line clip-path="none"')}
+<ellipse cx="200" cy="200" rx="40" ry="30" fill="${AMBER}" opacity="0.28" filter="HALO"/>
+<rect x="192" y="200" width="16" height="40" rx="2" fill="#efe2cf" opacity="0.9"/>
+<path d="M200 178 c7 8 7 16 0 22 c-7 -6 -7 -14 0 -22z" fill="${AMBER}" filter="GLOW"/>
+<path d="M60 250 c0 -40 10 -60 30 -70 c-6 -10 -6 -26 6 -32 c12 -6 22 4 22 16 c0 8 -4 14 -8 16 c16 8 22 30 22 70z" fill="#050408"/>
+<path d="M340 250 c0 -40 -10 -60 -30 -70 c6 -10 6 -26 -6 -32 c-12 -6 -22 4 -22 16 c0 8 4 14 8 16 c-16 8 -22 30 -22 70z" fill="#050408"/>`,
+
+    // 5 — lua e corda de seda vermelha
+    moon: () => `
+${stars(11, 60)}
+<circle cx="200" cy="110" r="70" fill="${PINK}" opacity="0.14" filter="HALO"/>
+<circle cx="200" cy="110" r="62" fill="none" stroke="${INK}" stroke-opacity="0.18" stroke-width="1"/>
+<path d="M222 52 a62 62 0 1 0 0 116 a48 48 0 1 1 0 -116z" fill="${INK}" opacity="0.92" filter="GLOW"/>
+<path d="M0 210 C60 170 110 240 170 205 S260 160 300 200 S370 230 400 190" fill="none" stroke="${RED}" stroke-width="3" filter="GLOW"/>
+<path d="M0 220 C60 180 110 250 170 215 S260 170 300 210 S370 240 400 200" fill="none" stroke="${RED}" stroke-opacity="0.5" stroke-width="1.4"/>
+<text x="200" y="240" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="18" letter-spacing="6" fill="${PINK}" filter="GLOW">lua</text>`,
+
+    // 6 — venda de seda e velas
+    silk: () => `
+<g>${[60, 110, 300, 345].map((x, i) => `
+  <ellipse cx="${x}" cy="${170 - i % 2 * 14}" rx="22" ry="22" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+  <rect x="${x - 6}" y="${176 - i % 2 * 14}" width="12" height="${60 + i % 2 * 14}" fill="#efe2cf" opacity="0.85"/>
+  <path d="M${x} ${158 - i % 2 * 14} c5 6 5 12 0 17 c-5 -5 -5 -11 0 -17z" fill="${AMBER}" filter="GLOW"/>`).join("")}</g>
+<path d="M30 95 C110 60 160 130 200 100 S300 60 370 100" fill="none" stroke="${PINK}" stroke-width="14" stroke-linecap="round" opacity="0.22" filter="HALO"/>
+<path d="M30 95 C110 60 160 130 200 100 S300 60 370 100" fill="none" stroke="#1a0d14" stroke-width="12" stroke-linecap="round"/>
+<path d="M30 95 C110 60 160 130 200 100 S300 60 370 100" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<path d="M30 89 C110 54 160 124 200 94 S300 54 370 94" fill="none" stroke="${INK}" stroke-opacity="0.3" stroke-width="0.8"/>
+<path d="M200 100 c-10 20 -30 40 -24 70 M204 102 c14 18 26 44 16 74" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<path d="M150 210 c20 -8 30 8 50 0 s30 -8 50 0" fill="none" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>`,
+
+    // 7 — o fio vermelho em forma de coração, sobre o mar
+    thread: () => `
+${stars(23, 50)}
+<g stroke="${INK}" stroke-opacity="0.18" fill="none">${[200, 214, 228, 242].map((y, i) => `<path d="M0 ${y} q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0" stroke-width="${1.2 - i * 0.2}"/>`).join("")}</g>
+<circle cx="200" cy="105" r="70" fill="${RED}" opacity="0.12" filter="HALO"/>
+<path d="M90 175 C120 175 140 160 150 140 C110 120 120 60 170 70 C190 74 200 92 200 100 C200 92 210 74 230 70 C280 60 290 120 250 140 C260 160 280 175 310 175" fill="none" stroke="${RED}" stroke-width="2.6" stroke-linecap="round" filter="GLOW"/>
+<g fill="none" stroke="${INK}" stroke-width="1.8" filter="GLOW">
+  <rect x="64" y="160" width="26" height="30" rx="12"/><path d="M70 160 v-12 a7 7 0 0 1 14 0 v12"/>
+  <rect x="310" y="160" width="26" height="30" rx="12"/><path d="M316 160 v-12 a7 7 0 0 1 14 0 v12"/>
+</g>
+<path d="M68 172 h22 M310 172 h22" stroke="${RED}" stroke-width="3" filter="GLOW"/>`,
+
+    // 8 — fotografias espalhadas e o fio partido
+    letter: () => `
+<g fill="#0e0b10" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.4">
+  <g transform="rotate(-12 110 100)"><rect x="60" y="55" width="100" height="80"/><rect x="68" y="63" width="84" height="56" fill="#17121a"/></g>
+  <g transform="rotate(8 270 90)"><rect x="220" y="45" width="100" height="80"/><rect x="228" y="53" width="84" height="56" fill="#17121a"/></g>
+  <g transform="rotate(-3 190 170)"><rect x="140" y="125" width="110" height="88"/><rect x="148" y="133" width="94" height="62" fill="#17121a"/></g>
+</g>
+<g fill="${INK}" opacity="0.35">
+  <path d="M100 110 c0 -10 6 -14 10 -14 s10 4 10 14 l8 8 h-36z" transform="rotate(-12 110 100)"/>
+  <path d="M260 100 c0 -10 6 -14 10 -14 s10 4 10 14 l8 8 h-36z" transform="rotate(8 270 90)"/>
+  <path d="M185 182 c0 -10 6 -14 10 -14 s10 4 10 14 l8 8 h-36z" transform="rotate(-3 190 170)"/>
+</g>
+<circle cx="195" cy="168" r="18" fill="none" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<path d="M20 220 C70 200 110 236 168 214" fill="none" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>
+<path d="M232 210 C290 230 330 196 380 214" fill="none" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>
+<path d="M168 214 l6 -4 M168 214 l5 4 M232 210 l-6 -4 M232 210 l-4 5" stroke="${RED}" stroke-width="1.4"/>
+<text x="200" y="40" text-anchor="middle" font-family="'Space Mono', monospace" font-size="11" letter-spacing="4" fill="${PINK}" filter="GLOW">MARÇO</text>`,
+
+    // 9 — armazém em chamas, guindastes
+    fire: () => `
+<rect x="0" y="0" width="400" height="250" fill="${RED}" opacity="0.06"/>
+<g fill="none" stroke="${AMBER}" stroke-opacity="0.45" stroke-width="1.4">
+  <path d="M20 250 V40 h50 M20 60 h70 l-20 30 M45 40 l25 20"/>
+  <path d="M380 250 V60 h-40 M380 80 h-60 l14 24"/>
+</g>
+<path d="M60 250 V140 L130 100 L270 100 L340 140 V250z" fill="#09060a" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+<g fill="${AMBER}" opacity="0.3">${[100, 150, 200, 250, 300].map(x => `<rect x="${x - 8}" y="150" width="16" height="22"/>`).join("")}</g>
+<ellipse cx="200" cy="220" rx="140" ry="50" fill="${RED}" opacity="0.35" filter="HALO"/>
+<g filter="GLOW">
+  <path d="M110 250 c-10 -30 10 -40 6 -70 c18 18 20 34 16 48 c8 -10 10 -24 6 -36 c22 20 26 46 18 58z" fill="${RED}"/>
+  <path d="M180 250 c-14 -40 14 -60 8 -100 c26 26 28 50 22 70 c10 -14 14 -34 8 -50 c30 30 34 60 24 80z" fill="${AMBER}"/>
+  <path d="M260 250 c-10 -30 10 -40 6 -64 c18 16 20 32 16 46 c8 -10 10 -22 6 -32 c20 18 24 40 16 50z" fill="${PINK}"/>
+</g>
+<g fill="${AMBER}">${[[150,120],[230,90],[280,130],[200,60],[120,150]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="1.6" opacity="0.8"/>`).join("")}</g>`,
+
+    // 10 — livro aberto, rosas, ponte e lua nova
+    book: () => `
+${stars(31, 60)}
+<path d="M30 140 Q200 30 370 140" fill="none" stroke="${INK}" stroke-opacity="0.25" stroke-width="1.6"/>
+<path d="M30 140 H370 M60 140 V122 M100 140 V95 M140 140 V78 M180 140 V70 M220 140 V70 M260 140 V78 M300 140 V95 M340 140 V122" stroke="${INK}" stroke-opacity="0.18" stroke-width="1"/>
+<circle cx="200" cy="40" r="14" fill="none" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.2"/>
+<ellipse cx="200" cy="200" rx="150" ry="40" fill="${PINK}" opacity="0.14" filter="HALO"/>
+<g fill="#120c12" stroke="${PINK}" stroke-width="2" filter="GLOW">
+  <path d="M200 225 C160 205 110 205 70 215 V160 C110 150 160 152 200 172z"/>
+  <path d="M200 225 C240 205 290 205 330 215 V160 C290 150 240 152 200 172z"/>
+</g>
+<g stroke="${INK}" stroke-opacity="0.35" stroke-width="1">${[0,1,2,3].map(i => `<path d="M88 ${176 + i * 9} C120 ${170 + i * 9} 160 ${172 + i * 9} 188 ${184 + i * 9}"/><path d="M212 ${184 + i * 9} C240 ${172 + i * 9} 280 ${170 + i * 9} 312 ${176 + i * 9}"/>`).join("")}</g>
+<g filter="GLOW">
+  <circle cx="92" cy="150" r="12" fill="${RED}"/><path d="M86 150 a6 6 0 0 1 12 0 a4 4 0 0 1 -8 0" fill="none" stroke="#3a0010" stroke-width="1.4"/>
+  <circle cx="312" cy="150" r="10" fill="${RED}"/><path d="M307 150 a5 5 0 0 1 10 0 a3 3 0 0 1 -6 0" fill="none" stroke="#3a0010" stroke-width="1.4"/>
+</g>
+<path d="M200 172 C210 150 240 140 260 120" fill="none" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<circle cx="266" cy="114" r="8" fill="none" stroke="${AMBER}" stroke-width="2.4" filter="GLOW"/>
+<circle cx="266" cy="106" r="3" fill="${RED}" filter="GLOW"/>`
+  };
+
+  // Prólogo — a lanterna, o livro de lendas e o fio de lã
+  scenes.storm = () => `
+${rain(53, 80, INK, 0.16)}
+<path d="M300 0 l-18 46 h14 l-20 50" fill="none" stroke="${INK}" stroke-width="1.6" filter="GLOW" opacity="0.7"/>
+<path d="M150 150 L360 60 L380 120 L170 175z" fill="${AMBER}" opacity="0.10" filter="HALO"/>
+<path d="M150 150 L360 60 M170 175 L380 120" stroke="${AMBER}" stroke-opacity="0.25" stroke-width="1"/>
+<g fill="none" stroke="${AMBER}" stroke-width="2" filter="GLOW" transform="rotate(-18 130 165)">
+  <rect x="96" y="152" width="44" height="24" rx="4"/><path d="M140 150 l14 -6 v40 l-14 -6"/>
+</g>
+<g fill="#120c12" stroke="${PINK}" stroke-width="1.8" filter="GLOW">
+  <path d="M200 228 C175 214 140 214 112 222 V188 C140 180 175 182 200 196z"/>
+  <path d="M200 228 C225 214 260 214 288 222 V188 C260 180 225 182 200 196z"/>
+</g>
+<path d="M60 240 C90 200 120 250 160 214 S230 170 250 196" fill="none" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>
+<circle cx="250" cy="196" r="5" fill="none" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<g fill="${AMBER}" opacity="0.8"><circle cx="62" cy="50" r="2"/><circle cx="74" cy="44" r="1.2"/></g>
+<path d="M40 70 c10 -24 30 -24 40 0" fill="none" stroke="${INK}" stroke-opacity="0.3"/>`;
+
+  const palettes = {
+    storm: ["#100a16", "#040306"],
+    door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
+    window: ["#0b0a1c", "#030308"], moon: ["#13081a", "#040206"], silk: ["#170910", "#050204"],
+    thread: ["#14060c", "#030206"], letter: ["#0f0a10", "#040305"], fire: ["#1b0807", "#060203"],
+    book: ["#120818", "#040206"]
+  };
+
+  window.renderArt = function (key) {
+    // Uma imagem (ex.: "historias/x/imagens/capa.jpg") em vez de um desenho
+    if (key && /[\/.]/.test(key)) {
+      const src = String(key).replace(/"/g, "&quot;");
+      return `<img class="art-img" src="${src}" alt="" loading="lazy">`;
+    }
+    const id = "a" + (++uid);
+    const p = palettes[key] || ["#111", "#000"];
+    return wrap((scenes[key] || (() => ""))(), p[0], p[1], id);
+  };
+})();
