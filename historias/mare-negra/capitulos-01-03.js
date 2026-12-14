@@ -5,7 +5,7 @@ title: "A Entrega",
 when: "Lisboa · quinta-feira, 14 de novembro · 08h15",
 recap: "De madrugada, no porto comercial de Setúbal, a fotojornalista Carla Nogueira fotografou uma descarga clandestina escoltada por agentes da PSP e viu o Subintendente Paulo Serpa executar um estivador. Descoberta, conseguiu fugir para Lisboa com o cartão de memória escondido no soutien.",
 epigraph: "Quando os lobos usam farda, não se pede ajuda à matilha.",
-art: "door",
+art: "mn-escape",
 text: `O apartamento da Carla ficava num terceiro andar sem elevador, em Arroios, com janelas altas que davam para os telhados vermelhos e uma cozinha onde cabiam mal duas pessoas se uma delas estivesse a abrir o frigorífico.
 
 Às oito e um quarto da manhã, o Vasco estava sentado à mesa da cozinha com os óculos de leitura na ponta do nariz, o portátil aberto à frente e uma chávena de café que já tinha arrefecido há vinte minutos. Não dizia uma palavra desde que a quinta fotografia aparecera no ecrã.
@@ -120,7 +120,7 @@ title: "A Estrada para Sul",
 when: "Estrada Nacional 120 · quinta-feira, 14 de novembro · 11h30",
 recap: "Homens de Paulo Serpa cercaram o prédio da Carla em Lisboa. O seu editor, Vasco, chamou Rodrigo Tavares, um ex-militar que lhe destruiu o telemóvel e a tirou pela escada de serviço segundos antes de a porta ser arrombada.",
 epigraph: "A distância mais perigosa não é a que separa duas cidades — é o palmo entre dois bancos de um carro.",
-art: "key",
+art: "mn-road",
 text: `O carro do Rodrigo era uma carrinha Volvo antiga, azul-escura, limpa por dentro mas sem um único objeto pessoal à vista. Nenhum ambientador, nenhuma fotografia, nenhuma conta de portagem esquecida no porta-luvas. Era o carro de um homem que não deixava pegadas em lado nenhum.
 
 Saíram de Lisboa por estradas secundárias, evitando a Ponte 25 de Abril e dando a volta pela Ponte Vasco da Gama antes de descerem por Alcácer do Sal sem nunca tocarem na autoestrada. Durante a primeira hora, o Rodrigo quase não falou. Conduzia com uma mão firme no volante e a outra pousada perto da alavanca das mudanças, os olhos a varrerem o retrovisor de dez em dez segundos com um automatismo que deixava a Carla nervosa.
@@ -209,7 +209,7 @@ title: "A Casa nas Arribas",
 when: "Costa Vicentina · quinta-feira, 14 de novembro · 18h10",
 recap: "Rodrigo levou Carla para sul por estradas secundárias até uma casa isolada de pedra e vidro nas arribas da Costa Vicentina, sem rede nem vizinhos, vigiada apenas pelo cão rafeiro Sombra.",
 epigraph: "Fechar duas pessoas na mesma casa durante uma tempestade nunca é apenas uma questão de segurança.",
-art: "window",
+art: "mn-cliff",
 text: `Por dentro, a casa era surpreendentemente acolhedora — e quase espartana, tal como o dono.
 
 Uma sala ampla com lareira de ferro fundido, um sofá grande de tecido escuro, uma mesa de madeira maciça, uma cozinha aberta com o essencial e duas portas ao fundo de um corredor curto: dois quartos e uma casa de banho comum entre ambos. As janelas voltadas a oeste davam diretamente para o abismo das arribas e para o mar negro que rugia lá em baixo.

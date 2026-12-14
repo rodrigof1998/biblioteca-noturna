@@ -7,7 +7,7 @@ window.LIVROS["mare-negra"] = {
   tagline: "Ele foi pago para a manter viva. Não para a desejar.",
   coverTitle: ["maré", "negra"],
   names: ["Carla", "Rodrigo"],
-  cover: "storm",
+  cover: "mn-cliff",
   tocTagline: "Uma noite no cais. Uma casa nas arribas. Nenhuma regra que resista.",
 
   // Página "Personagens" — sem spoilers.
@@ -62,7 +62,7 @@ window.LIVROS["mare-negra"] = {
       title: "A Noite no Cais",
       when: "Porto Comercial de Setúbal · quinta-feira, 14 de novembro · 02h40",
       epigraph: "Há fotografias que nunca deviam ter sido tiradas — e que ninguém consegue apagar.",
-      art: "storm",
+      art: "mn-dock",
       text: `O nevoeiro no Sado não sobe da água; cai em cima do cais como um cobertor molhado e cheira a sal, gasóleo e ferrugem.
 
 A Carla Nogueira estava agachada entre dois contentores azuis no terminal sul, com o casaco impermeável fechado até ao queixo e os joelhos já dormentes do frio do cimento. Tinha a máquina fotográfica encostada ao rosto — uma Nikon pesada com uma teleobjetiva de duzentos milímetros — e respirava devagar pela boca para não embaciar o visor.

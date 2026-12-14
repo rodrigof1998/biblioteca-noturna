@@ -5,7 +5,7 @@ title: "A Vila e o Regresso",
 when: "Vila Nova de Milfontes e Costa Vicentina · terça-feira, 19 de novembro",
 recap: "O contacto do Rodrigo, Nuno, avisou que Vasco desapareceu em Lisboa e que o seu portátil foi levado. Sabendo que o cerco pode estar a apertar, Rodrigo leva Carla à vila ao fim da tarde para comprar mantimentos de reserva e combustível.",
 epigraph: "Quando o perigo encosta à porta, o corpo lembra-se de tudo o que ainda não viveu.",
-art: "mask",
+art: "mn-glass",
 text: `Vila Nova de Milfontes, às cinco e meia de uma terça-feira de novembro, parecia uma vila fantasma.
 
 Os cafés da rua principal tinham as esplanadas recolhidas, o nevoeiro salgado entrava pelo rio Mira adentro e quase não havia carros na estrada. A Carla usava o casaco comprido do Rodrigo por cima da camisola, um gorro escuro puxado sobre o cabelo apanhado e a cabeça ligeiramente baixa, tal como ele lhe pedira.
@@ -110,7 +110,7 @@ title: "O Cerco na Falésia",
 when: "Costa Vicentina · quarta-feira, 20 de novembro · 03h15",
 recap: "Depois de um encontro suspeito na vila e de uma noite intensa junto à janela virada ao mar, dois carros aproximam-se da casa das arribas de madrugada com os faróis apagados. Os homens de Paulo Serpa encontraram o esconderijo.",
 epigraph: "Ele jurou que ninguém a tocava. E manteve a palavra com sangue.",
-art: "fire",
+art: "mn-ambush",
 text: `Em menos de um minuto, a Carla tinha vestido as calças, a camisola escura e as botas, com o cartão de memória já guardado dentro do soutien e a Nikon pendurada ao pescoço por puro instinto.
 
 O Rodrigo não acendeu uma única lâmpada. Conduziu-a até à pequena despensa de pedra atrás da cozinha, onde havia uma porta baixa que dava para a cave dos depósitos de água.

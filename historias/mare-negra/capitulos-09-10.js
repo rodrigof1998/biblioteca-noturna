@@ -5,7 +5,7 @@ title: "Setúbal de Madrugada",
 when: "Península da Mitrena, Setúbal · quinta-feira, 21 de novembro · 05h40",
 recap: "Três homens de Serpa invadiram a casa das arribas. Rodrigo ficou ferido no flanco, mas com a ajuda da Carla — que cegou um atacante com o flash da Nikon — neutralizou-os e descobriu que Vasco está preso num armazém da Mitrena, em Setúbal. Com a ajuda do Nuno, avançam para o resgate.",
 epigraph: "A verdade só precisa de cinco segundos de luz para destruir dez anos de sombra.",
-art: "letter",
+art: "mn-dawn",
 text: `O Nuno encontrou-os duas horas depois numa bomba abandonada perto de Grândola, com uma carrinha comercial branca, um portátil encriptado ligado a um router de satélite e dois rádios curtos.
 
 Olhou para a ligadura por baixo do casaco do Rodrigo, depois para a Carla, e abanou a cabeça com um meio sorriso seco.
@@ -92,7 +92,7 @@ title: "Onde o Mar Começa",
 when: "Costa Vicentina · sexta-feira, 12 de dezembro · 19h30",
 recap: "Paulo Serpa foi detido em flagrante depois de as fotografias da Carla serem divulgadas simultaneamente à imprensa e à Procuradoria Europeia. Vasco foi resgatado com vida, mas Rodrigo desapareceu no nevoeiro antes da chegada da Polícia Judiciária.",
 epigraph: "Há casas que só ficam completas quando a pessoa certa decide bater à porta.",
-art: "moon",
+art: "mn-horizon",
 text: `Três semanas depois, o caso de Paulo Serpa ainda abria todos os telejornais.
 
 Prisão preventiva sem fiança, duas detenções adicionais no comando da PSP, uma comissão de inquérito parlamentar e o nome de Carla Nogueira citado em todas as redações do país como a fotojornalista que não baixou a câmara quando toda a gente teria fugido.

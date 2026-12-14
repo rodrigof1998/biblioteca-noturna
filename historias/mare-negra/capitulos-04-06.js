@@ -5,7 +5,7 @@ title: "Guerra Fria",
 when: "Costa Vicentina · domingo, 17 de novembro",
 recap: "Três dias fechados na casa das arribas durante o temporal. Entre regras rígidas, silêncios carregados e olhares que demoram sempre um segundo a mais, a tensão entre a Carla e o Rodrigo tornou-se quase impossível de ignorar.",
 epigraph: "A disciplina só aguenta até alguém descobrir exatamente onde carregar.",
-art: "moon",
+art: "mn-tension",
 text: `Ao terceiro dia de chuva, a casa começou a parecer pequena demais para os dois.
 
 A Carla acordou cedo, ainda antes das sete, e foi para a cozinha fazer café. O Rodrigo já lá não estava — a porta do alpendre tinha ficado destrancada e o Sombra dormia enrolado no tapete de entrada, seco da chuva. Ela espreitou pelo vidro lateral e viu-o lá fora, junto ao muro baixo da arriba, de t-shirt escura colada ao corpo pela humidade, a fazer barras numa viga de ferro do alpendre como se não estivessem onze graus e vento de norte.
@@ -104,7 +104,7 @@ title: "Tempestade Sem Luz",
 when: "Costa Vicentina · segunda-feira, 18 de novembro · 22h30",
 recap: "A tensão rebentou num primeiro beijo voraz na cozinha que deixou ambos a arder, mas Rodrigo recuou no último segundo, prometendo que quando a tivesse não seria à pressa. Nessa noite, uma tempestade atlântica corta a eletricidade da casa.",
 epigraph: "No escuro não há disfarces — só pele, respiração e verdade.",
-art: "silk",
+art: "mn-blackout",
 text: `Às dez da noite, a tempestade atlântica chegou com toda a força.
 
 O vento batia nas portadas de ferro com estrondos secos que faziam vibrar os vidros, e o mar lá em baixo soava a trovão contínuo. Às dez e vinte, as lâmpadas da sala piscaram duas vezes e apagaram-se de vez, mergulhando a casa num escuro completo quebrado apenas pelo brilho alaranjado das brasas na lareira.
@@ -229,7 +229,7 @@ title: "Maré Cheia",
 when: "Costa Vicentina · terça-feira, 19 de novembro",
 recap: "Durante o apagão provocado pela tempestade, a barreira entre a Carla e o Rodrigo caiu por completo. Depois de ele partilhar o motivo pelo qual deixou as Operações Especiais, passaram uma noite intensa, explícita e sem reservas juntos.",
 epigraph: "Há mulheres que não nos salvam da escuridão — tornam a escuridão habitável.",
-art: "fire",
+art: "mn-shower",
 text: `A Carla acordou com o cheiro a café acabado de fazer e com uma dor doce e preguiçosa entre as coxas que a fez sorrir ainda de olhos fechados.
 
 Estava nua debaixo do edredão na cama do Rodrigo, com a luz cinzenta da manhã a entrar pelas frestas das portadas. A eletricidade tinha voltado durante a madrugada — ouvia-se o zumbido discreto do frigorífico lá fora.
