@@ -200,12 +200,221 @@ ${rain(53, 80, INK, 0.16)}
 <g fill="${AMBER}" opacity="0.8"><circle cx="62" cy="50" r="2"/><circle cx="74" cy="44" r="1.2"/></g>
 <path d="M40 70 c10 -24 30 -24 40 0" fill="none" stroke="${INK}" stroke-opacity="0.3"/>`;
 
+  // ---------- Ilustrações exclusivas de "Maré Negra" ----------
+  const CYAN = "#48d1ff";
+
+  // Capa & Prólogo — cais de Setúbal, contentores, objetiva da câmara e cartão SD
+  scenes["mn-dock"] = () => `
+${rain(61, 65, INK, 0.14)}
+<g fill="none" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.3">
+  <path d="M25 220 V55 h65 M25 78 h85 l-26 32 M55 55 l30 23"/>
+  <path d="M365 220 V70 h-50 M365 92 h-70 l20 26"/>
+</g>
+<g fill="#07070d" stroke="${CYAN}" stroke-opacity="0.35" stroke-width="1.2">
+  <rect x="40" y="155" width="76" height="42"/><rect x="118" y="165" width="64" height="32"/>
+  <rect x="278" y="160" width="80" height="37"/>
+</g>
+<g stroke="${CYAN}" stroke-opacity="0.22" fill="none">${[205, 218, 232, 244].map((y, i) => `<path d="M0 ${y} q30 -5 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="${1.2 - i * 0.2}"/>`).join("")}</g>
+<circle cx="200" cy="118" r="64" fill="${RED}" opacity="0.10" filter="HALO"/>
+<circle cx="200" cy="118" r="54" fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<circle cx="200" cy="118" r="36" fill="none" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="6 4"/>
+<circle cx="200" cy="118" r="16" fill="none" stroke="${RED}" stroke-width="1.8" filter="GLOW"/>
+<path d="M132 70 h14 v-14 M268 70 h-14 v-14 M132 166 h14 v14 M268 166 h-14 v14" fill="none" stroke="${INK}" stroke-opacity="0.6" stroke-width="1.4"/>
+<circle cx="152" cy="76" r="3.5" fill="${RED}" filter="GLOW"/>
+<text x="162" y="79" font-family="'Space Mono', monospace" font-size="9" letter-spacing="2" fill="${RED}" filter="GLOW">REC</text>
+<g transform="translate(302 108) rotate(12)">
+  <path d="M0 6 l6 -6 h22 v34 h-28 z" fill="#0b0812" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+  <line x1="6" y1="8" x2="6" y2="16" stroke="${AMBER}" stroke-width="1.4"/><line x1="11" y1="8" x2="11" y2="16" stroke="${AMBER}" stroke-width="1.4"/><line x1="16" y1="8" x2="16" y2="16" stroke="${AMBER}" stroke-width="1.4"/>
+</g>`;
+
+  // Cap. 1 — Lisboa à chuva, telemóvel e cartão SIM partido, faróis na rua
+  scenes["mn-escape"] = () => `
+${rain(17, 75, INK, 0.16)}
+<g fill="none" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.2">
+  <path d="M20 250 V80 h70 V250 M90 250 V55 h85 V250 M225 250 V65 h75 V250 M300 250 V95 h80 V250"/>
+  <rect x="110" y="75" width="16" height="24"/><rect x="140" y="75" width="16" height="24"/>
+  <rect x="242" y="85" width="16" height="24"/><rect x="270" y="85" width="16" height="24"/>
+</g>
+<ellipse cx="160" cy="215" rx="34" ry="12" fill="${AMBER}" opacity="0.24" filter="HALO"/>
+<ellipse cx="240" cy="215" rx="34" ry="12" fill="${AMBER}" opacity="0.24" filter="HALO"/>
+<circle cx="160" cy="215" r="5" fill="${AMBER}" filter="GLOW"/>
+<circle cx="240" cy="215" r="5" fill="${AMBER}" filter="GLOW"/>
+<g transform="translate(172 62) rotate(-8)">
+  <rect x="0" y="0" width="52" height="92" rx="8" fill="#0b0812" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+  <path d="M10 18 L42 54 M38 22 L14 68" stroke="${RED}" stroke-width="1.6" filter="GLOW"/>
+</g>
+<g transform="translate(248 92) rotate(14)">
+  <path d="M0 0 h18 l6 6 v14 h-24 z" fill="#0e0a14" stroke="${CYAN}" stroke-width="1.6" filter="GLOW"/>
+  <path d="M8 -4 L16 26" stroke="${RED}" stroke-width="2.2" filter="GLOW"/>
+</g>`;
+
+  // Cap. 2 — estrada molhada para sul, luzes traseiras vermelhas na chuva
+  scenes["mn-road"] = () => `
+${rain(29, 80, INK, 0.16)}
+${stars(7, 25)}
+<path d="M185 110 L20 250 M215 110 L380 250" fill="none" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.5"/>
+<path d="M200 115 V132 M200 148 V172 M200 194 V228" stroke="${AMBER}" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M0 135 Q45 95 95 128 T185 115 M215 115 Q270 92 325 125 T400 130" fill="#050409" stroke="${INK}" stroke-opacity="0.2" stroke-width="1.2"/>
+<ellipse cx="174" cy="148" rx="34" ry="12" fill="${RED}" opacity="0.26" filter="HALO"/>
+<ellipse cx="226" cy="148" rx="34" ry="12" fill="${RED}" opacity="0.26" filter="HALO"/>
+<path d="M160 152 h16 M224 152 h16" stroke="${RED}" stroke-width="4" stroke-linecap="round" filter="GLOW"/>
+<path d="M158 152 c-28 24 -52 54 -76 98 M242 152 c28 24 52 54 76 98" fill="none" stroke="${RED}" stroke-opacity="0.38" stroke-width="2" filter="GLOW"/>
+<path d="M168 140 l8 -14 h48 l8 14 z" fill="#07050a" stroke="${PINK}" stroke-opacity="0.5" stroke-width="1.4"/>`;
+
+  // Cap. 3 — casa de pedra e vidro nas arribas, ondas e o cão Sombra
+  scenes["mn-cliff"] = () => `
+${stars(13, 45)}
+<circle cx="82" cy="54" r="24" fill="${VIOLET}" opacity="0.18" filter="HALO"/>
+<path d="M92 34 a24 24 0 1 0 0 40 a18 18 0 1 1 0 -40z" fill="${INK}" opacity="0.88" filter="GLOW"/>
+<path d="M150 250 L185 170 L235 152 H400 V250z" fill="#07060b" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.4"/>
+<rect x="242" y="108" width="122" height="44" fill="#0a080f" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.5"/>
+<rect x="256" y="118" width="54" height="24" fill="${AMBER}" opacity="0.35" filter="HALO"/>
+<rect x="256" y="118" width="54" height="24" fill="${AMBER}" fill-opacity="0.42" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+<rect x="322" y="118" width="28" height="24" fill="none" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.4"/>
+<g stroke="${CYAN}" stroke-opacity="0.45" fill="none" filter="GLOW">
+  <path d="M0 202 q28 -12 56 0 t56 0 t56 0" stroke-width="1.8"/>
+  <path d="M0 222 q32 -10 64 0 t64 0 t40 -4" stroke-width="1.4" stroke-opacity="0.65"/>
+  <path d="M0 240 q25 -8 50 0 t50 0 t50 0" stroke-width="1" stroke-opacity="0.4"/>
+</g>
+<g transform="translate(202 128)">
+  <path d="M6 24 c0 -10 4 -16 10 -18 l-2 -8 l7 5 h6 l7 -5 l-2 8 c6 3 9 9 9 18z" fill="#050408" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle cx="24" cy="11" r="1.8" fill="${AMBER}" filter="GLOW"/>
+</g>`;
+
+  // Cap. 4 — guerra fria na cozinha: duas canecas de café e tensão elétrica
+  scenes["mn-tension"] = () => `
+${rain(43, 45, INK, 0.12)}
+<line x1="30" y1="205" x2="370" y2="205" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.6"/>
+<ellipse cx="200" cy="112" rx="85" ry="50" fill="${PINK}" opacity="0.12" filter="HALO"/>
+<path d="M122 205 c6 -34 18 -56 38 -66 c-8 -12 -6 -32 8 -40 c16 -8 30 6 30 22 c0 12 -6 20 -12 24 c14 10 20 26 22 60z" fill="#060409" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.5"/>
+<path d="M278 205 c-6 -34 -18 -56 -38 -66 c8 -12 6 -32 -8 -40 c-16 -8 -30 6 -30 22 c0 12 6 20 12 24 c-14 10 -20 26 -22 60z" fill="#060409" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.5"/>
+<path d="M196 108 l8 -10 l-4 14 l8 -8" fill="none" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+<g fill="#0c0810" stroke="${AMBER}" stroke-width="1.8" filter="GLOW">
+  <rect x="64" y="170" width="28" height="34" rx="3"/><path d="M92 178 h7 a6 6 0 0 1 0 14 h-7" fill="none"/>
+  <rect x="308" y="170" width="28" height="34" rx="3"/><path d="M308 178 h-7 a6 6 0 0 0 0 14 h7" fill="none"/>
+</g>
+<g fill="none" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.2">
+  <path d="M74 164 c-4 -8 4 -14 0 -22 M82 164 c4 -8 -4 -14 0 -22"/>
+  <path d="M318 164 c-4 -8 4 -14 0 -22 M326 164 c4 -8 -4 -14 0 -22"/>
+</g>`;
+
+  // Cap. 5 — tempestade sem luz: velas, brasas, vinho e renda negra
+  scenes["mn-blackout"] = () => `
+<path d="M325 0 l-16 44 h13 l-18 48" fill="none" stroke="${CYAN}" stroke-width="1.6" filter="GLOW" opacity="0.65"/>
+<ellipse cx="200" cy="188" rx="120" ry="44" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+<g>${[[88, 170, 52], [116, 182, 40], [312, 174, 48]].map(([x, y, h]) => `
+  <ellipse cx="${x}" cy="${y - 12}" rx="20" ry="18" fill="${AMBER}" opacity="0.24" filter="HALO"/>
+  <rect x="${x - 7}" y="${y}" width="14" height="${h}" rx="2" fill="#f0dfc8" opacity="0.88"/>
+  <path d="M${x} ${y - 20} c6 7 6 13 0 19 c-6 -6 -6 -12 0 -19z" fill="${AMBER}" filter="GLOW"/>`).join("")}</g>
+<g fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW">
+  <path d="M168 128 c0 24 12 36 20 36 s20 -12 20 -36 z M188 164 v44 M172 208 h32"/>
+  <path d="M172 146 c8 4 24 4 32 0" stroke="${RED}" stroke-width="2.4"/>
+</g>
+<path d="M140 232 C175 212 225 244 260 222 C285 206 320 228 355 214" fill="none" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>
+<path d="M140 238 C175 218 225 250 260 228 C285 212 320 234 355 220" fill="none" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.2"/>`;
+
+  // Cap. 6 — maré cheia: vidro embaciado do duche, gotas e alerta no telefone satélite
+  scenes["mn-shower"] = () => `
+<rect x="65" y="18" width="270" height="214" rx="6" fill="#0d0a16" fill-opacity="0.7" stroke="${CYAN}" stroke-opacity="0.35" stroke-width="1.6"/>
+<ellipse cx="190" cy="124" rx="90" ry="70" fill="${PINK}" opacity="0.14" filter="HALO"/>
+<g stroke="${CYAN}" stroke-opacity="0.38" stroke-width="1.2" stroke-linecap="round">
+  ${[[95,45,32],[120,70,48],[148,36,28],[230,52,44],[265,80,38],[292,42,30],[175,165,36],[245,155,42]].map(([x,y,l]) => `<line x1="${x}" y1="${y}" x2="${x}" y2="${y+l}"/><circle cx="${x}" cy="${y+l+3}" r="1.6" fill="${CYAN}"/>`).join("")}
+</g>
+<g fill="none" stroke="${PINK}" stroke-width="2.2" filter="GLOW" stroke-linecap="round">
+  <path d="M155 152 c-10 -12 -14 -26 -10 -40 M166 146 v-44 M178 144 v-48 M190 148 v-42 M200 154 c6 -10 8 -20 6 -30"/>
+  <path d="M155 152 c10 12 32 12 45 2"/>
+</g>
+<g transform="translate(274 148)">
+  <rect x="0" y="18" width="32" height="54" rx="4" fill="#08060e" stroke="${INK}" stroke-opacity="0.6" stroke-width="1.4"/>
+  <line x1="24" y1="18" x2="24" y2="-4" stroke="${INK}" stroke-opacity="0.7" stroke-width="2"/>
+  <circle cx="16" cy="34" r="4" fill="${RED}" filter="GLOW"/>
+  <path d="M16 4 a12 12 0 0 1 16 0 M12 -2 a18 18 0 0 1 24 0" fill="none" stroke="${RED}" stroke-width="1.4" filter="GLOW"/>
+</g>`;
+
+  // Cap. 7 — janela panorâmica virada ao mar e dois faróis no nevoeiro
+  scenes["mn-glass"] = () => `
+${stars(37, 40)}
+${rain(51, 55, INK, 0.14)}
+<rect x="34" y="24" width="332" height="178" fill="#070814" stroke="${VIOLET}" stroke-width="2" filter="GLOW"/>
+<line x1="200" y1="24" x2="200" y2="202" stroke="${VIOLET}" stroke-opacity="0.45" stroke-width="1.4"/>
+<g stroke="${CYAN}" stroke-opacity="0.3" fill="none">
+  <path d="M36 164 q28 -8 56 0 t56 0 t56 0 t56 0 t56 0 t52 0"/>
+  <path d="M36 182 q32 -6 64 0 t64 0 t64 0 t64 0 t72 0"/>
+</g>
+<circle cx="118" cy="116" r="48" fill="${PINK}" opacity="0.14" filter="HALO"/>
+<path d="M88 202 c4 -30 14 -48 30 -56 c-6 -10 -4 -26 8 -32 c12 -6 22 4 22 18 c0 10 -4 16 -8 20 c12 8 18 22 20 50z" fill="#05040a" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.4"/>
+<path d="M116 202 c4 -34 14 -54 32 -62 c-6 -12 -4 -28 10 -34 c14 -6 24 6 24 20 c0 10 -4 18 -10 22 c14 8 20 24 22 54z" fill="#06040c" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.4"/>
+<ellipse cx="290" cy="150" rx="22" ry="8" fill="${AMBER}" opacity="0.32" filter="HALO"/>
+<ellipse cx="322" cy="150" rx="22" ry="8" fill="${AMBER}" opacity="0.32" filter="HALO"/>
+<circle cx="290" cy="150" r="3" fill="${AMBER}" filter="GLOW"/>
+<circle cx="322" cy="150" r="3" fill="${AMBER}" filter="GLOW"/>`;
+
+  // Cap. 8 — cerco na falésia: clarão do flash da câmara e vidro partido
+  scenes["mn-ambush"] = () => `
+<circle cx="200" cy="118" r="88" fill="${INK}" opacity="0.24" filter="HALO"/>
+<circle cx="200" cy="118" r="34" fill="${AMBER}" opacity="0.35" filter="HALO"/>
+<g stroke="${INK}" stroke-width="2" filter="GLOW">
+  <line x1="200" y1="22" x2="200" y2="214"/><line x1="104" y1="118" x2="296" y2="118"/>
+  <line x1="132" y1="50" x2="268" y2="186"/><line x1="268" y1="50" x2="132" y2="186"/>
+</g>
+<g stroke="${CYAN}" stroke-opacity="0.5" stroke-width="1.2">
+  <path d="M200 118 L40 20 M200 118 L360 30 M200 118 L30 190 M200 118 L370 205"/>
+</g>
+<circle cx="200" cy="118" r="10" fill="${INK}" filter="GLOW"/>
+<g fill="${RED}" filter="GLOW">
+  <path d="M74 182 c5 8 5 14 0 18 c-5 -4 -5 -10 0 -18z"/>
+  <path d="M92 204 c4 6 4 11 0 14 c-4 -3 -4 -8 0 -14z"/>
+  <path d="M326 176 c5 8 5 14 0 18 c-5 -4 -5 -10 0 -18z"/>
+</g>`;
+
+  // Cap. 9 — Setúbal de madrugada: armazém, sirenes azul e vermelho e envio das fotos
+  scenes["mn-dawn"] = () => `
+<ellipse cx="95" cy="175" rx="95" ry="50" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="305" cy="175" rx="95" ry="50" fill="${RED}" opacity="0.24" filter="HALO"/>
+<path d="M40 250 V130 L120 96 H280 L360 130 V250z" fill="#08070d" stroke="${INK}" stroke-opacity="0.38" stroke-width="1.4"/>
+<g fill="none" stroke="${INK}" stroke-opacity="0.25" stroke-width="1.2">
+  <rect x="64" y="64" width="26" height="66"/><rect x="310" y="72" width="26" height="58"/>
+</g>
+<g transform="translate(178 122)">
+  <rect x="0" y="0" width="44" height="74" rx="6" fill="#0c0a14" stroke="${CYAN}" stroke-width="1.8" filter="GLOW"/>
+  <path d="M12 36 l8 8 l14 -16" fill="none" stroke="${CYAN}" stroke-width="2.2" filter="GLOW"/>
+</g>
+<g fill="none" stroke="${PINK}" stroke-width="1.8" filter="GLOW">
+  <path d="M174 108 a34 34 0 0 1 52 0"/><path d="M158 92 a54 54 0 0 1 84 0"/><path d="M142 76 a74 74 0 0 1 116 0"/>
+</g>`;
+
+  // Cap. 10 — onde o mar começa: casa iluminada na arriba sob o céu estrelado e dois perfis juntos
+  scenes["mn-horizon"] = () => `
+${stars(71, 65)}
+<circle cx="200" cy="64" r="36" fill="${PINK}" opacity="0.16" filter="HALO"/>
+<circle cx="200" cy="64" r="22" fill="${INK}" opacity="0.9" filter="GLOW"/>
+<path d="M0 218 L115 162 H285 L400 218 V250 H0z" fill="#07060b" stroke="${INK}" stroke-opacity="0.25" stroke-width="1.2"/>
+<rect x="132" y="118" width="136" height="44" fill="#0b0812" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="150" y="126" width="100" height="28" fill="${AMBER}" opacity="0.34" filter="HALO"/>
+<rect x="150" y="126" width="100" height="28" fill="${AMBER}" fill-opacity="0.38" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+<path d="M188 154 v-14 c0 -4 3 -7 6 -7 s6 3 6 7 v14 M200 154 v-16 c0 -4 3 -7 6 -7 s6 3 6 7 v16" fill="#09060c"/>
+<g stroke="${CYAN}" stroke-opacity="0.4" fill="none" filter="GLOW">
+  <path d="M0 226 q30 -8 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1.6"/>
+  <path d="M0 242 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1.1"/>
+</g>`;
+
   const palettes = {
     storm: ["#100a16", "#040306"],
     door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
     window: ["#0b0a1c", "#030308"], moon: ["#13081a", "#040206"], silk: ["#170910", "#050204"],
     thread: ["#14060c", "#030206"], letter: ["#0f0a10", "#040305"], fire: ["#1b0807", "#060203"],
-    book: ["#120818", "#040206"]
+    book: ["#120818", "#040206"],
+    "mn-dock": ["#08101c", "#03050a"],
+    "mn-escape": ["#110918", "#040307"],
+    "mn-road": ["#12080e", "#040205"],
+    "mn-cliff": ["#090e1c", "#030408"],
+    "mn-tension": ["#170812", "#050206"],
+    "mn-blackout": ["#180a0b", "#050203"],
+    "mn-shower": ["#0a111c", "#040308"],
+    "mn-glass": ["#0c0a1b", "#030308"],
+    "mn-ambush": ["#16080c", "#040204"],
+    "mn-dawn": ["#0b0d1b", "#040308"],
+    "mn-horizon": ["#0b0d1e", "#030308"]
   };
 
   window.renderArt = function (key) {
