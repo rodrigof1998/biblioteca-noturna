@@ -398,6 +398,171 @@ ${stars(71, 65)}
   <path d="M0 242 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1.1"/>
 </g>`;
 
+  // ---------- Ilustrações exclusivas de "Fogo Frio" ----------
+  const GOLD = "#ffcf6e";
+
+  // Prólogo — trovoada seca no Alentejo, bala de metal na bandeja e linha de sutura
+  scenes["ff-storm"] = () => `
+${stars(19, 30)}
+<path d="M310 0 l-22 52 h16 l-26 62" fill="none" stroke="${GOLD}" stroke-width="2" filter="GLOW" opacity="0.85"/>
+<path d="M90 0 l-14 34 h10 l-16 42" fill="none" stroke="${INK}" stroke-width="1.3" filter="GLOW" opacity="0.5"/>
+<path d="M0 215 Q80 185 160 205 T320 198 T400 212 V250 H0z" fill="#08060a" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.2"/>
+<ellipse cx="200" cy="158" rx="96" ry="26" fill="#0d0912" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.6"/>
+<ellipse cx="200" cy="158" rx="74" ry="18" fill="${RED}" opacity="0.14" filter="HALO"/>
+<path d="M188 152 h18 c6 0 10 3 10 6 s-4 6 -10 6 h-18 z" fill="${AMBER}" stroke="${GOLD}" stroke-width="1.6" filter="GLOW"/>
+<path d="M142 158 C160 144 176 172 192 158 M218 158 C236 144 252 170 272 154" fill="none" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<g fill="${RED}" filter="GLOW">
+  <circle cx="164" cy="166" r="2.6"/><circle cx="242" cy="164" r="2"/>
+</g>`;
+
+  // Capa & Cap. 1 — Herdade do Corvo no montado, sobreiros e a égua Bruma
+  scenes["ff-herdade"] = () => `
+${stars(47, 50)}
+<circle cx="322" cy="58" r="28" fill="${AMBER}" opacity="0.2" filter="HALO"/>
+<circle cx="322" cy="58" r="18" fill="${AMBER}" opacity="0.85" filter="GLOW"/>
+<path d="M0 200 Q110 170 210 185 T400 178 V250 H0z" fill="#08060a" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.2"/>
+<path d="M150 182 V128 L230 112 L310 128 V182z" fill="#0c0910" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.5"/>
+<line x1="150" y1="176" x2="310" y2="176" stroke="${CYAN}" stroke-opacity="0.55" stroke-width="2"/>
+<rect x="182" y="142" width="24" height="22" fill="${AMBER}" fill-opacity="0.45" stroke="${AMBER}" stroke-width="1.6" filter="GLOW"/>
+<rect x="254" y="142" width="24" height="22" fill="${AMBER}" fill-opacity="0.45" stroke="${AMBER}" stroke-width="1.6" filter="GLOW"/>
+<rect x="220" y="146" width="20" height="36" fill="#07050a" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.4"/>
+<g fill="#060509" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.3">
+  <path d="M52 210 v-42 m0 0 c-24 -6 -28 -28 -6 -36 c14 -14 38 -6 36 14 c14 8 8 24 -12 24z"/>
+  <path d="M356 204 v-34 m0 0 c-18 -4 -20 -22 -4 -28 c10 -10 28 -4 26 12 c10 6 6 18 -10 18z"/>
+</g>
+<g transform="translate(88 168)" fill="#07050a" stroke="${PINK}" stroke-opacity="0.7" stroke-width="1.5" filter="GLOW">
+  <path d="M8 42 v-22 c0 -8 10 -12 22 -12 l12 -10 l6 4 l-4 10 c4 4 4 10 2 14 v16 h-6 v-14 h-24 v14 z"/>
+</g>`;
+
+  // Cap. 2 — sedã preto na praça da vila e cartão branco com número
+  scenes["ff-car"] = () => `
+<g fill="none" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.2">
+  <path d="M20 210 V110 h75 V210 M95 210 V95 L145 75 L195 95 V210 M295 210 V115 h85 V210"/>
+  <rect x="137" y="112" width="16" height="28" rx="8"/>
+</g>
+<ellipse cx="145" cy="182" rx="90" ry="18" fill="${RED}" opacity="0.14" filter="HALO"/>
+<path d="M62 182 l18 -26 h104 l26 26 z" fill="#09070d" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="96" cy="184" r="11" fill="#060409" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<circle cx="180" cy="184" r="11" fill="#060409" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<circle cx="206" cy="174" r="4" fill="${AMBER}" filter="GLOW"/>
+<g transform="translate(232 68) rotate(8)">
+  <rect x="0" y="0" width="118" height="68" rx="4" fill="#130e18" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+  <line x1="18" y1="26" x2="98" y2="26" stroke="${INK}" stroke-opacity="0.65" stroke-width="1.6"/>
+  <line x1="28" y1="42" x2="88" y2="42" stroke="${RED}" stroke-width="1.8" filter="GLOW"/>
+</g>`;
+
+  // Cap. 3 — portões altos de ferro da herdade sob o céu estrelado do Alentejo
+  scenes["ff-gate"] = () => `
+${stars(63, 75)}
+<circle cx="200" cy="70" r="34" fill="${VIOLET}" opacity="0.16" filter="HALO"/>
+<path d="M210 46 a24 24 0 1 0 0 46 a18 18 0 1 1 0 -46z" fill="${INK}" opacity="0.88" filter="GLOW"/>
+<g fill="#08060c" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6">
+  <rect x="58" y="88" width="24" height="162"/><rect x="318" y="88" width="24" height="162"/>
+</g>
+<g stroke="${PINK}" stroke-width="1.8" filter="GLOW" fill="none">
+  <path d="M82 108 Q140 82 198 112 V250 M318 108 Q260 82 202 112 V250"/>
+  ${[102,122,142,162,182,218,238,258,278,298].map(x => `<line x1="${x}" y1="106" x2="${x}" y2="250" stroke-opacity="0.6"/>`).join("")}
+  <line x1="82" y1="168" x2="318" y2="168" stroke-opacity="0.8"/>
+</g>
+<circle cx="200" cy="168" r="7" fill="#09060d" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>`;
+
+  // Cap. 4 — alpendre quente à noite: candeeiro de parede, mesa e estrelas
+  scenes["ff-porch"] = () => `
+${stars(29, 65)}
+<path d="M0 44 H400 M68 44 V250 M332 44 V250" stroke="${INK}" stroke-opacity="0.32" stroke-width="2"/>
+<ellipse cx="200" cy="94" rx="84" ry="52" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+<path d="M186 78 h28 l6 26 h-40 z" fill="#17100b" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>
+<circle cx="200" cy="96" r="6" fill="${GOLD}" filter="GLOW"/>
+<path d="M90 220 H310" stroke="${INK}" stroke-opacity="0.45" stroke-width="2"/>
+<g fill="none" stroke="${PINK}" stroke-width="1.8" filter="GLOW">
+  <path d="M150 220 v-28 c0 -6 4 -10 12 -10 s12 4 12 10 v28"/>
+  <path d="M226 220 v-28 c0 -6 4 -10 12 -10 s12 4 12 10 v28"/>
+</g>
+<path d="M126 196 C158 176 242 176 274 196" fill="none" stroke="${RED}" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="4 4"/>`;
+
+  // Cap. 5 — tanque de pedra debaixo das oliveiras com água fresca e reflexos néon
+  scenes["ff-tank"] = () => `
+<g fill="#06070b" stroke="${INK}" stroke-opacity="0.26" stroke-width="1.3">
+  <path d="M0 78 C55 24 135 28 172 68 C135 88 68 92 0 78z"/>
+  <path d="M400 72 C345 20 265 26 228 66 C265 86 332 90 400 72z"/>
+</g>
+<rect x="46" y="128" width="308" height="96" rx="4" fill="#071019" stroke="${INK}" stroke-opacity="0.5" stroke-width="2"/>
+<ellipse cx="200" cy="176" rx="124" ry="30" fill="${CYAN}" opacity="0.18" filter="HALO"/>
+<g stroke="${CYAN}" stroke-width="1.6" fill="none" filter="GLOW">
+  <path d="M62 158 q28 -7 56 0 t56 0 t56 0 t56 0 t52 0"/>
+  <path d="M62 180 q32 -6 64 0 t64 0 t64 0 t64 0 t20 0" stroke-opacity="0.7"/>
+  <path d="M74 202 q26 -5 52 0 t52 0 t52 0 t52 0 t40 0" stroke-opacity="0.45"/>
+</g>
+<path d="M354 114 h-36 v14" fill="none" stroke="${INK}" stroke-opacity="0.6" stroke-width="2.4"/>
+<path d="M318 128 c0 16 -4 26 -2 38" fill="none" stroke="${CYAN}" stroke-width="2.2" filter="GLOW"/>
+<circle cx="198" cy="172" r="24" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW" opacity="0.75"/>
+<circle cx="198" cy="172" r="42" fill="none" stroke="${PINK}" stroke-opacity="0.35" stroke-width="1.2"/>`;
+
+  // Cap. 6 — noite de verão no quarto: candeeiro quente, lençóis e renda negra
+  scenes["ff-candle"] = () => `
+${stars(33, 35)}
+<rect x="40" y="24" width="96" height="122" fill="#07060f" stroke="${INK}" stroke-opacity="0.32" stroke-width="1.5"/>
+<line x1="88" y1="24" x2="88" y2="146" stroke="${INK}" stroke-opacity="0.25" stroke-width="1.2"/>
+<ellipse cx="298" cy="126" rx="68" ry="62" fill="${AMBER}" opacity="0.24" filter="HALO"/>
+<path d="M276 116 h44 l8 34 h-60 z" fill="#1b110c" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>
+<line x1="298" y1="150" x2="298" y2="188" stroke="${AMBER}" stroke-width="2"/>
+<line x1="280" y1="188" x2="316" y2="188" stroke="${AMBER}" stroke-width="2"/>
+<path d="M24 218 C92 178 158 232 232 198 S338 176 382 212" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M24 230 C92 190 158 244 232 210 S338 188 382 224" fill="none" stroke="${RED}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+
+  // Cap. 7 — chuva nas cavalariças: lanterna amarela, feno e telhado à chuva
+  scenes["ff-stables"] = () => `
+${rain(77, 80, INK, 0.16)}
+<path d="M24 106 L200 32 L376 106" fill="none" stroke="${INK}" stroke-opacity="0.45" stroke-width="2"/>
+<path d="M46 106 V250 M354 106 V250 M120 106 V250 M280 106 V250" stroke="${INK}" stroke-opacity="0.22" stroke-width="1.4"/>
+<ellipse cx="200" cy="128" rx="76" ry="60" fill="${AMBER}" opacity="0.24" filter="HALO"/>
+<g fill="none" stroke="${AMBER}" stroke-width="2" filter="GLOW">
+  <line x1="200" y1="34" x2="200" y2="88"/>
+  <rect x="184" y="88" width="32" height="44" rx="6"/>
+  <path d="M200 102 c5 6 5 12 0 18 c-5 -6 -5 -12 0 -18z" fill="${GOLD}"/>
+</g>
+<path d="M94 250 C128 196 176 206 200 220 C224 206 272 196 306 250z" fill="#110b0c" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>`;
+
+  // Cap. 8 — fogo no olival: árvores em silhueta, chamas e feixe branco dos faróis
+  scenes["ff-fire"] = () => `
+<ellipse cx="200" cy="210" rx="165" ry="62" fill="${RED}" opacity="0.34" filter="HALO"/>
+<path d="M0 198 L250 112 L250 176 L0 236z" fill="${INK}" opacity="0.16" filter="HALO"/>
+<g filter="GLOW">
+  <path d="M62 250 c-12 -34 12 -52 6 -88 c22 22 24 44 18 62 c10 -12 12 -28 6 -44 c26 24 30 52 20 70z" fill="${RED}"/>
+  <path d="M168 250 c-14 -42 14 -64 8 -108 c28 28 30 54 22 76 c12 -16 14 -36 8 -54 c32 32 36 66 26 86z" fill="${AMBER}"/>
+  <path d="M286 250 c-12 -34 12 -48 6 -82 c22 20 24 42 18 58 c10 -12 12 -26 6 -40 c24 22 28 48 18 64z" fill="${PINK}"/>
+</g>
+<g fill="#080508" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4">
+  <path d="M126 250 v-84 m0 0 c-26 -8 -30 -34 -6 -44 c18 -16 44 -8 42 18 c16 10 8 28 -14 28z"/>
+  <path d="M332 250 v-74 m0 0 c-22 -6 -26 -28 -4 -36 c14 -14 36 -6 34 14 c14 8 8 22 -12 22z"/>
+</g>`;
+
+  // Cap. 9 — contas fechadas: caderno aberto, chave e amanhecer sobre o montado
+  scenes["ff-dawn"] = () => `
+<ellipse cx="200" cy="196" rx="160" ry="52" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+<path d="M0 205 Q100 178 200 192 T400 184 V250 H0z" fill="#09070b" stroke="${AMBER}" stroke-opacity="0.35" stroke-width="1.4"/>
+<g fill="#100b13" stroke="${PINK}" stroke-width="2" filter="GLOW">
+  <path d="M200 176 C168 160 128 160 96 168 V112 C128 104 168 106 200 122z"/>
+  <path d="M200 176 C232 160 272 160 304 168 V112 C272 104 232 106 200 122z"/>
+</g>
+<g stroke="${INK}" stroke-opacity="0.35" stroke-width="1">
+  ${[0,1,2,3].map(i => `<path d="M112 ${126+i*10} h68 M220 ${126+i*10} h68"/>`).join("")}
+</g>
+<g fill="none" stroke="${GOLD}" stroke-width="2.2" filter="GLOW">
+  <circle cx="200" cy="68" r="14"/><path d="M200 82 v28 m0 -10 h10 m-10 8 h8"/>
+</g>`;
+
+  // Cap. 10 — primeira chuva de outono: janela quente da herdade com fumo da lareira e gotas
+  scenes["ff-rain"] = () => `
+${rain(89, 75, CYAN, 0.24)}
+<path d="M0 212 Q120 186 240 198 T400 192 V250 H0z" fill="#07060a" stroke="${INK}" stroke-opacity="0.24" stroke-width="1.2"/>
+<path d="M108 202 V124 L200 94 L292 124 V202z" fill="#0b0810" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.6"/>
+<rect x="242" y="88" width="16" height="32" fill="#0b0810" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.3"/>
+<path d="M250 86 c-6 -14 8 -22 2 -36 c-4 -10 10 -18 6 -30" fill="none" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6"/>
+<rect x="148" y="138" width="104" height="40" fill="${AMBER}" opacity="0.35" filter="HALO"/>
+<rect x="148" y="138" width="104" height="40" fill="${AMBER}" fill-opacity="0.4" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>
+<path d="M188 178 v-18 c0 -5 4 -8 7 -8 s7 3 7 8 v18 M202 178 v-20 c0 -5 4 -8 7 -8 s7 3 7 8 v20" fill="#0a070d"/>`;
+
   const palettes = {
     storm: ["#100a16", "#040306"],
     door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
@@ -414,7 +579,18 @@ ${stars(71, 65)}
     "mn-glass": ["#0c0a1b", "#030308"],
     "mn-ambush": ["#16080c", "#040204"],
     "mn-dawn": ["#0b0d1b", "#040308"],
-    "mn-horizon": ["#0b0d1e", "#030308"]
+    "mn-horizon": ["#0b0d1e", "#030308"],
+    "ff-storm": ["#140b0e", "#050305"],
+    "ff-herdade": ["#170e0a", "#050304"],
+    "ff-car": ["#130a12", "#040305"],
+    "ff-gate": ["#100918", "#040206"],
+    "ff-porch": ["#160d09", "#050304"],
+    "ff-tank": ["#08121a", "#030508"],
+    "ff-candle": ["#180b0f", "#050204"],
+    "ff-stables": ["#160c0a", "#050304"],
+    "ff-fire": ["#1d0806", "#060202"],
+    "ff-dawn": ["#190f0a", "#050305"],
+    "ff-rain": ["#0a0e19", "#030407"]
   };
 
   window.renderArt = function (key) {
