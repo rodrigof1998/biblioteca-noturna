@@ -563,6 +563,153 @@ ${rain(89, 75, CYAN, 0.24)}
 <rect x="148" y="138" width="104" height="40" fill="${AMBER}" fill-opacity="0.4" stroke="${AMBER}" stroke-width="2" filter="GLOW"/>
 <path d="M188 178 v-18 c0 -5 4 -8 7 -8 s7 3 7 8 v18 M202 178 v-20 c0 -5 4 -8 7 -8 s7 3 7 8 v20" fill="#0a070d"/>`;
 
+  // ---------- Ilustrações exclusivas de "Chave de Ferro" ----------
+
+  // Prólogo — nevoeiro cerrado em Sintra, chave de ferro caída e gotas de sangue
+  scenes["cf-fog"] = () => `
+${rain(93, 60, INK, 0.14)}
+<g fill="#06070c" stroke="${INK}" stroke-opacity="0.2" stroke-width="1.2">
+  <path d="M20 250 L48 72 L76 250 M78 250 L108 98 L138 250 M265 250 L295 82 L325 250 M322 250 L356 64 L390 250"/>
+</g>
+<ellipse cx="200" cy="186" rx="180" ry="34" fill="${INK}" opacity="0.08" filter="HALO"/>
+<ellipse cx="200" cy="148" rx="70" ry="38" fill="${VIOLET}" opacity="0.14" filter="HALO"/>
+<g fill="none" stroke="${INK}" stroke-width="2.4" filter="GLOW" stroke-linecap="round" transform="rotate(-12 200 148)">
+  <circle cx="136" cy="148" r="24"/><circle cx="136" cy="148" r="10"/>
+  <path d="M160 148 H274 M236 148 v20 h10 v-12 h10 v16 h10 v-24"/>
+</g>
+<g fill="${RED}" filter="GLOW">
+  <circle cx="242" cy="196" r="3.2"/><circle cx="258" cy="204" r="2.2"/><circle cx="230" cy="206" r="1.8"/>
+</g>`;
+
+  // Capa & Cap. 1 — Palacete das Camélias no nevoeiro da serra com camélias néon
+  scenes["cf-palace"] = () => `
+${stars(57, 45)}
+<circle cx="92" cy="52" r="26" fill="${VIOLET}" opacity="0.18" filter="HALO"/>
+<path d="M102 32 a22 22 0 1 0 0 38 a17 17 0 1 1 0 -38z" fill="${INK}" opacity="0.88" filter="GLOW"/>
+<path d="M84 228 V116 L112 90 L140 116 V228 M140 228 V96 H260 V228 M260 228 V116 L288 90 L316 116 V228" fill="#09070f" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.4"/>
+<g fill="${AMBER}" fill-opacity="0.42" stroke="${AMBER}" stroke-width="1.4" filter="GLOW">
+  <rect x="162" y="116" width="18" height="28" rx="9"/><rect x="191" y="116" width="18" height="28" rx="9"/><rect x="220" y="116" width="18" height="28" rx="9"/>
+  <rect x="188" y="176" width="24" height="52" rx="12" fill="#0a070f" stroke="${PINK}"/>
+</g>
+<g filter="GLOW">
+  <circle cx="72" cy="208" r="10" fill="${RED}"/><circle cx="96" cy="222" r="8" fill="${PINK}"/>
+  <circle cx="328" cy="210" r="10" fill="${RED}"/><circle cx="304" cy="222" r="8" fill="${PINK}"/>
+</g>
+<ellipse cx="200" cy="236" rx="190" ry="20" fill="${VIOLET}" opacity="0.16" filter="HALO"/>`;
+
+  // Cap. 2 — a décima segunda porta de ferro sob a escada e o gato preto Nero
+  scenes["cf-door"] = () => `
+<path d="M0 108 L260 18 V44 L0 134z" fill="#08060c" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.4"/>
+<path d="M134 250 V126 a66 66 0 0 1 132 0 V250z" fill="#0a0810" stroke="${VIOLET}" stroke-width="2.2" filter="GLOW"/>
+<g stroke="${INK}" stroke-opacity="0.4" stroke-width="1.4">
+  <line x1="134" y1="158" x2="266" y2="158"/><line x1="134" y1="204" x2="266" y2="204"/>
+  <circle cx="242" cy="180" r="5" fill="none" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+  <path d="M242 185 v10" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+</g>
+<g transform="translate(88 188)">
+  <path d="M4 60 c0 -20 6 -34 18 -38 l-5 -16 l12 9 h10 l12 -9 l-5 16 c12 4 18 18 18 38z" fill="#050408" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.3"/>
+  <circle cx="24" cy="28" r="2.4" fill="${GOLD}" filter="GLOW"/><circle cx="40" cy="28" r="2.4" fill="${GOLD}" filter="GLOW"/>
+</g>`;
+
+  // Cap. 3 — planta arquitetónica de 1894 com a galeria oculta marcada a vermelho
+  scenes["cf-blueprint"] = () => `
+<rect x="34" y="26" width="332" height="198" rx="3" fill="#09101d" stroke="${CYAN}" stroke-opacity="0.55" stroke-width="1.8" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-opacity="0.22" stroke-width="0.8">
+  ${[74,114,154,194,234,274,314].map(x => `<line x1="${x}" y1="26" x2="${x}" y2="224"/>`).join("")}
+  ${[66,106,146,186].map(y => `<line x1="34" y1="${y}" x2="366" y2="${y}"/>`).join("")}
+</g>
+<g fill="none" stroke="${INK}" stroke-opacity="0.7" stroke-width="1.6">
+  <rect x="76" y="58" width="144" height="118"/><line x1="148" y1="58" x2="148" y2="176"/><line x1="76" y1="116" x2="220" y2="116"/>
+</g>
+<path d="M220 132 H334 V162 H220 z" fill="${RED}" fill-opacity="0.16" stroke="${RED}" stroke-width="2.2" stroke-dasharray="6 4" filter="GLOW"/>
+<text x="277" y="151" text-anchor="middle" font-family="'Space Mono', monospace" font-size="10" letter-spacing="2" fill="${RED}" filter="GLOW">1894</text>`;
+
+  // Cap. 4 — lareira acesa na biblioteca, dois copos de vinho e o gato Nero
+  scenes["cf-hearth"] = () => `
+<rect x="86" y="70" width="228" height="180" fill="#09070d" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.8"/>
+<path d="M126 250 V142 a74 74 0 0 1 148 0 V250z" fill="#050408" stroke="${AMBER}" stroke-opacity="0.6" stroke-width="1.8"/>
+<ellipse cx="200" cy="212" rx="68" ry="34" fill="${RED}" opacity="0.32" filter="HALO"/>
+<g filter="GLOW">
+  <path d="M172 246 c-8 -24 8 -36 4 -58 c14 14 16 28 12 40 c8 -10 10 -22 6 -32 c18 18 20 38 14 50z" fill="${AMBER}"/>
+  <path d="M206 246 c-6 -18 6 -28 4 -44 c12 10 14 22 10 30 c12 10 14 24 8 34z" fill="${RED}"/>
+</g>
+<g fill="none" stroke="${PINK}" stroke-width="1.8" filter="GLOW">
+  <path d="M52 178 c0 16 8 24 14 24 s14 -8 14 -24 z M66 202 v34 M54 236 h24"/>
+  <path d="M320 178 c0 16 8 24 14 24 s14 -8 14 -24 z M334 202 v34 M322 236 h24"/>
+</g>`;
+
+  // Cap. 5 — estufa de vidro à chuva com camélias vermelhas e vapor
+  scenes["cf-greenhouse"] = () => `
+${rain(31, 65, CYAN, 0.22)}
+<path d="M56 250 V118 a144 92 0 0 1 288 0 V250" fill="#080c14" stroke="${CYAN}" stroke-opacity="0.55" stroke-width="2" filter="GLOW"/>
+<path d="M200 26 V250 M122 48 V250 M278 48 V250 M56 146 H344" stroke="${CYAN}" stroke-opacity="0.28" stroke-width="1.2"/>
+<ellipse cx="200" cy="176" rx="92" ry="44" fill="${PINK}" opacity="0.16" filter="HALO"/>
+<g filter="GLOW">
+  <circle cx="128" cy="186" r="14" fill="${RED}"/><circle cx="152" cy="204" r="11" fill="${PINK}"/>
+  <circle cx="272" cy="182" r="14" fill="${RED}"/><circle cx="248" cy="202" r="10" fill="${INK}" opacity="0.85"/>
+</g>
+<path d="M168 250 c4 -26 12 -42 26 -48 c-4 -8 -2 -20 6 -24 c8 -4 16 4 16 14 c0 6 -2 12 -6 14 c10 6 14 18 16 44z" fill="#06040a" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.3"/>`;
+
+  // Cap. 6 — meia-noite na biblioteca e no quarto: candeeiro quente e lençóis
+  scenes["cf-bed"] = () => `
+${stars(41, 45)}
+<ellipse cx="200" cy="146" rx="116" ry="56" fill="${PINK}" opacity="0.14" filter="HALO"/>
+<g stroke="${AMBER}" stroke-width="1.8" filter="GLOW" fill="none">
+  <ellipse cx="104" cy="134" rx="26" ry="22" fill="${AMBER}" opacity="0.16" filter="HALO"/>
+  <rect x="96" y="138" width="16" height="46" rx="2" fill="#efe2cf" stroke="none" opacity="0.88"/>
+  <path d="M104 116 c6 7 6 13 0 19 c-6 -6 -6 -12 0 -19z" fill="${AMBER}" stroke="none"/>
+  <rect x="288" y="144" width="16" height="40" rx="2" fill="#efe2cf" stroke="none" opacity="0.88"/>
+  <path d="M296 122 c6 7 6 13 0 19 c-6 -6 -6 -12 0 -19z" fill="${AMBER}" stroke="none"/>
+</g>
+<path d="M20 210 C90 170 155 228 220 194 S330 168 385 206" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 224 C90 184 155 242 220 208 S330 182 385 220" fill="none" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.6"/>`;
+
+  // Cap. 7 — atrás do ferro: caixas de arte na cave e carta de Lyon
+  scenes["cf-cellar"] = () => `
+<path d="M40 250 V110 a160 88 0 0 1 320 0 V250" fill="#08070e" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.6"/>
+<g fill="#0d0a12" stroke="${AMBER}" stroke-opacity="0.55" stroke-width="1.5">
+  <rect x="64" y="142" width="92" height="78"/><line x1="64" y1="142" x2="156" y2="220"/><line x1="156" y1="142" x2="64" y2="220"/>
+  <rect x="248" y="152" width="84" height="68"/><line x1="248" y1="152" x2="332" y2="220"/>
+</g>
+<g transform="translate(154 96) rotate(-6)">
+  <rect x="0" y="0" width="96" height="64" rx="3" fill="#150f19" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+  <path d="M0 0 L48 36 L96 0" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+  <circle cx="48" cy="36" r="6" fill="${RED}" filter="GLOW"/>
+</g>`;
+
+  // Cap. 8 — visita de inverno: faróis no temporal e duas sombras frente a frente
+  scenes["cf-key"] = () => `
+${rain(67, 85, INK, 0.18)}
+<ellipse cx="120" cy="192" rx="46" ry="18" fill="${AMBER}" opacity="0.28" filter="HALO"/>
+<ellipse cx="280" cy="192" rx="46" ry="18" fill="${AMBER}" opacity="0.28" filter="HALO"/>
+<circle cx="120" cy="192" r="6" fill="${AMBER}" filter="GLOW"/>
+<circle cx="280" cy="192" r="6" fill="${AMBER}" filter="GLOW"/>
+<path d="M168 92 h64 v84 h-64 z" fill="#07050b" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<path d="M196 122 v24 M204 122 v24" stroke="${RED}" stroke-width="2.2" filter="GLOW"/>
+<path d="M120 192 L176 134 M280 192 L224 134" stroke="${AMBER}" stroke-opacity="0.24" stroke-width="1.4"/>`;
+
+  // Cap. 9 — labirinto de pedra: arco da galeria subterrânea e sirenes azuis lá fora
+  scenes["cf-tunnel"] = () => `
+<ellipse cx="200" cy="126" rx="110" ry="70" fill="${CYAN}" opacity="0.16" filter="HALO"/>
+<g fill="none" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.8">
+  <path d="M40 250 V120 a160 110 0 0 1 320 0 V250"/>
+  <path d="M88 250 V132 a112 78 0 0 1 224 0 V250" stroke-opacity="0.35"/>
+  <path d="M136 250 V146 a64 46 0 0 1 128 0 V250" stroke="${CYAN}" stroke-opacity="0.65" filter="GLOW"/>
+</g>
+<ellipse cx="152" cy="156" rx="34" ry="22" fill="${CYAN}" opacity="0.25" filter="HALO"/>
+<ellipse cx="248" cy="156" rx="34" ry="22" fill="${RED}" opacity="0.25" filter="HALO"/>
+<circle cx="200" cy="176" r="14" fill="none" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>
+<path d="M200 190 v28 m0 -10 h10 m-10 8 h8" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>`;
+
+  // Cap. 10 — portadas abertas ao sol frio de inverno na serra de Sintra
+  scenes["cf-sunlight"] = () => `
+<circle cx="200" cy="86" r="56" fill="${GOLD}" opacity="0.24" filter="HALO"/>
+<circle cx="200" cy="86" r="24" fill="${GOLD}" opacity="0.9" filter="GLOW"/>
+<path d="M104 34 H296 V222 H104 z" fill="none" stroke="${AMBER}" stroke-width="2.2" filter="GLOW"/>
+<path d="M104 34 L54 54 V206 L104 222 M296 34 L346 54 V206 L296 222" fill="#0d0912" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.6"/>
+<path d="M104 176 Q152 146 200 162 T296 154 V222 H104z" fill="#09070d" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.2"/>
+<path d="M182 222 v-26 c0 -6 4 -10 9 -10 s9 4 9 10 v26 M200 222 v-30 c0 -6 4 -10 9 -10 s9 4 9 10 v30" fill="#060409" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.2"/>`;
+
   const palettes = {
     storm: ["#100a16", "#040306"],
     door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
@@ -590,7 +737,18 @@ ${rain(89, 75, CYAN, 0.24)}
     "ff-stables": ["#160c0a", "#050304"],
     "ff-fire": ["#1d0806", "#060202"],
     "ff-dawn": ["#190f0a", "#050305"],
-    "ff-rain": ["#0a0e19", "#030407"]
+    "ff-rain": ["#0a0e19", "#030407"],
+    "cf-fog": ["#0c0a16", "#030307"],
+    "cf-palace": ["#110a1a", "#040307"],
+    "cf-door": ["#100918", "#040206"],
+    "cf-blueprint": ["#081120", "#03050a"],
+    "cf-hearth": ["#190c0b", "#050203"],
+    "cf-greenhouse": ["#09131a", "#030508"],
+    "cf-bed": ["#170912", "#050205"],
+    "cf-cellar": ["#110a14", "#040206"],
+    "cf-key": ["#15090e", "#040205"],
+    "cf-tunnel": ["#0a0f1c", "#030408"],
+    "cf-sunlight": ["#1a120b", "#050304"]
   };
 
   window.renderArt = function (key) {
