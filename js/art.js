@@ -854,6 +854,505 @@ ${rain(83, 75, INK, 0.16)}
   <path d="M320 168 c0 18 10 26 16 26 s16 -8 16 -26 z M336 194 v38 M322 232 h28"/>
 </g>`;
 
+  // ---------- Ilustrações exclusivas de "Dama de Copas" ----------
+  scenes["dc-atelier"] = () => `
+<rect x="116" y="34" width="168" height="148" fill="#0c0812" stroke="${GOLD}" stroke-width="2" filter="GLOW"/>
+<rect x="128" y="46" width="144" height="124" fill="#130d19" stroke="${PINK}" stroke-opacity="0.45" stroke-width="1.2"/>
+<path d="M140 156 Q178 96 208 132 T264 96" fill="none" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+<path d="M68 214 L182 128" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M182 128 l14 -10 c4 6 -2 14 -10 14z" fill="${RED}" filter="GLOW"/>
+<line x1="94" y1="226" x2="306" y2="226" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.6"/>`;
+
+  scenes["dc-card"] = () => `
+<ellipse cx="200" cy="126" rx="92" ry="76" fill="${RED}" opacity="0.16" filter="HALO"/>
+<g transform="translate(136 32) rotate(-4)">
+  <rect x="0" y="0" width="128" height="184" rx="10" fill="#0d0811" stroke="${PINK}" stroke-width="2.2" filter="GLOW"/>
+  <text x="16" y="30" font-family="Anton, Impact, sans-serif" font-size="22" fill="${RED}" filter="GLOW">Q</text>
+  <text x="104" y="170" font-family="Anton, Impact, sans-serif" font-size="22" fill="${RED}" filter="GLOW">Q</text>
+  <path d="M64 126 C40 104 34 82 48 70 C58 62 64 74 64 78 C64 74 70 62 80 70 C94 82 88 104 64 126z" fill="${RED}" filter="GLOW"/>
+</g>
+<g fill="none" stroke="${GOLD}" stroke-width="2" filter="GLOW">
+  <circle cx="84" cy="196" r="18"/><circle cx="84" cy="196" r="11" stroke-dasharray="4 3"/>
+  <circle cx="318" cy="186" r="20"/><circle cx="318" cy="186" r="12" stroke-dasharray="4 3"/>
+</g>`;
+
+  scenes["dc-club"] = () => `
+${rain(19, 55, INK, 0.14)}
+<rect x="132" y="54" width="136" height="196" fill="#0a070f" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.6"/>
+<rect x="150" y="88" width="100" height="162" fill="#060409" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<circle cx="234" cy="172" r="5" fill="${GOLD}" filter="GLOW"/>
+<ellipse cx="200" cy="48" rx="76" ry="20" fill="${RED}" opacity="0.22" filter="HALO"/>
+<text x="200" y="52" text-anchor="middle" font-family="'Space Mono', monospace" font-size="11" letter-spacing="5" fill="${RED}" filter="GLOW">CHIADO</text>`;
+
+  scenes["dc-gallery"] = () => `
+<ellipse cx="200" cy="108" rx="120" ry="64" fill="${AMBER}" opacity="0.16" filter="HALO"/>
+<path d="M140 20 L104 120 H296 L260 20z" fill="${AMBER}" opacity="0.08"/>
+<rect x="122" y="64" width="156" height="118" fill="#0d0912" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>
+<rect x="134" y="76" width="132" height="94" fill="#150e1a" stroke="${PINK}" stroke-opacity="0.5" stroke-width="1.2"/>
+<path d="M150 152 c18 -46 38 -52 50 -20 c12 -28 32 -22 48 20" fill="none" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<line x1="60" y1="216" x2="340" y2="216" stroke="${PINK}" stroke-opacity="0.5" stroke-width="1.6"/>`;
+
+  scenes["dc-rain"] = () => `
+${rain(37, 85, CYAN, 0.2)}
+<rect x="74" y="24" width="252" height="186" fill="#080a16" stroke="${VIOLET}" stroke-width="2" filter="GLOW"/>
+<line x1="200" y1="24" x2="200" y2="210" stroke="${VIOLET}" stroke-opacity="0.4" stroke-width="1.4"/>
+<ellipse cx="200" cy="144" rx="72" ry="44" fill="${PINK}" opacity="0.16" filter="HALO"/>
+<path d="M148 210 c4 -28 14 -44 30 -52 c-6 -10 -4 -24 8 -30 c12 -6 22 4 22 18 c0 8 -4 14 -8 18 c12 8 18 20 20 46z" fill="#06040b" stroke="${PINK}" stroke-opacity="0.65" stroke-width="1.4"/>`;
+
+  scenes["dc-velvet"] = () => `
+<ellipse cx="200" cy="146" rx="130" ry="52" fill="${RED}" opacity="0.2" filter="HALO"/>
+<path d="M64 196 V132 C64 106 94 104 114 114 H286 C306 104 336 106 336 132 V196 Z" fill="#16080f" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<path d="M88 158 H312" stroke="${RED}" stroke-opacity="0.6" stroke-width="1.6"/>
+<g fill="none" stroke="${AMBER}" stroke-width="1.8" filter="GLOW">
+  <path d="M162 70 l-10 30 h20 z M162 100 v18"/>
+  <path d="M238 70 l-10 30 h20 z M238 100 v18"/>
+</g>`;
+
+  scenes["dc-bed"] = () => `
+${stars(41, 45)}
+<rect x="52" y="22" width="296" height="128" fill="#070814" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.4"/>
+<g fill="${AMBER}" opacity="0.45">${[[88,128],[124,118],[168,132],[232,122],[280,116],[312,130]].map(([x,y]) => `<rect x="${x}" y="${y}" width="12" height="16"/>`).join("")}</g>
+<ellipse cx="200" cy="196" rx="130" ry="38" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M20 206 C90 172 156 226 226 192 S336 172 384 206" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 220 C90 186 156 240 226 206 S336 186 384 220" fill="none" stroke="${RED}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+
+  scenes["dc-vault"] = () => `
+<circle cx="200" cy="126" r="76" fill="#0a0812" stroke="${INK}" stroke-opacity="0.5" stroke-width="2.4"/>
+<circle cx="200" cy="126" r="52" fill="none" stroke="${CYAN}" stroke-width="1.8" stroke-dasharray="10 6" filter="GLOW"/>
+<circle cx="200" cy="126" r="22" fill="none" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>
+<path d="M200 74 V104 M200 148 V178 M148 126 H178 M222 126 H252" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>`;
+
+  scenes["dc-swap"] = () => `
+<rect x="56" y="54" width="112" height="136" fill="#0c0914" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<rect x="232" y="54" width="112" height="136" fill="#0c0914" stroke="${GOLD}" stroke-width="2" filter="GLOW"/>
+<path d="M178 104 H222 M212 96 l10 8 l-10 8 M222 140 H178 M188 132 l-10 8 l10 8" fill="none" stroke="${RED}" stroke-width="2.2" filter="GLOW"/>`;
+
+  scenes["dc-auction"] = () => `
+<ellipse cx="96" cy="166" rx="88" ry="44" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="304" cy="166" rx="88" ry="44" fill="${RED}" opacity="0.22" filter="HALO"/>
+<g transform="rotate(-18 200 116)" fill="none" stroke="${GOLD}" stroke-width="2.4" filter="GLOW">
+  <rect x="166" y="76" width="52" height="26" rx="4"/><line x1="192" y1="102" x2="192" y2="168"/>
+</g>
+<rect x="148" y="182" width="104" height="16" rx="3" fill="#120c14" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>`;
+
+  scenes["dc-lisbon"] = () => `
+<circle cx="200" cy="84" r="46" fill="${GOLD}" opacity="0.22" filter="HALO"/>
+<circle cx="200" cy="84" r="20" fill="${GOLD}" opacity="0.9" filter="GLOW"/>
+<path d="M0 198 L54 156 L108 190 L166 144 L224 182 L286 148 L344 184 L400 156 V250 H0z" fill="#0a0710" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.5"/>
+<path d="M174 250 v-28 c0 -6 4 -10 10 -10 s10 4 10 10 v28 M204 250 v-32 c0 -6 4 -10 10 -10 s10 4 10 10 v32" fill="#060409" stroke="${AMBER}" stroke-opacity="0.6" stroke-width="1.2"/>`;
+
+  // ---------- Ilustrações exclusivas de "Tinta e Sangue" ----------
+  scenes["ts-queima"] = () => `
+${rain(53, 80, INK, 0.16)}
+<ellipse cx="200" cy="148" rx="90" ry="60" fill="${RED}" opacity="0.18" filter="HALO"/>
+<path d="M120 250 L152 88 L200 72 L248 88 L280 250z" fill="#07050a" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6"/>
+<path d="M140 162 L260 124" stroke="${RED}" stroke-width="2.6" filter="GLOW"/>
+<g fill="${RED}" filter="GLOW"><circle cx="220" cy="176" r="4"/><circle cx="234" cy="196" r="2.6"/><circle cx="192" cy="190" r="3"/></g>`;
+
+  scenes["ts-court"] = () => `
+<g fill="none" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6">
+  <path d="M40 72 H360 M76 72 V196 M138 72 V196 M262 72 V196 M324 72 V196"/>
+  <path d="M24 196 H376 M14 216 H386 M4 236 H396"/>
+</g>
+<g fill="none" stroke="${GOLD}" stroke-width="2" filter="GLOW">
+  <line x1="200" y1="86" x2="200" y2="174"/><line x1="154" y1="108" x2="246" y2="108"/>
+  <path d="M154 108 l-14 28 h28 z M246 108 l-14 28 h28 z"/>
+</g>`;
+
+  scenes["ts-library"] = () => `
+<g stroke="${AMBER}" stroke-opacity="0.45" stroke-width="1.4" fill="none">
+  <path d="M48 250 V48 H152 V250 M248 250 V48 H352 V250"/>
+  ${[84,120,156,192,224].map(y => `<line x1="48" y1="${y}" x2="152" y2="${y}"/><line x1="248" y1="${y}" x2="352" y2="${y}"/>`).join("")}
+</g>
+<ellipse cx="200" cy="126" rx="56" ry="72" fill="${GOLD}" opacity="0.16" filter="HALO"/>
+<path d="M152 250 V106 a48 48 0 0 1 96 0 V250" fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["ts-bridge"] = () => `
+${stars(29, 45)}
+<path d="M0 156 H400 M30 156 Q100 104 170 156 M170 156 Q240 104 310 156 M310 156 Q355 120 400 156" fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-opacity="0.42" fill="none">
+  ${[184,200,216,232].map((y,i) => `<path d="M0 ${y} q28 -5 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t64 0" stroke-width="${1.5 - i*0.25}"/>`).join("")}
+</g>`;
+
+  scenes["ts-rain"] = () => `
+${rain(71, 90, INK, 0.18)}
+<path d="M60 250 L160 80 H240 L340 250" fill="#08070f" stroke="${VIOLET}" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="200" cy="64" r="24" fill="${AMBER}" opacity="0.28" filter="HALO"/>
+<circle cx="200" cy="64" r="6" fill="${AMBER}" filter="GLOW"/>
+<line x1="200" y1="70" x2="200" y2="128" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6"/>`;
+
+  scenes["ts-desk"] = () => `
+<ellipse cx="200" cy="118" rx="92" ry="52" fill="${AMBER}" opacity="0.2" filter="HALO"/>
+<path d="M168 96 h64 l12 24 h-88 z" fill="#0d2219" stroke="${CYAN}" stroke-width="2" filter="GLOW"/>
+<line x1="200" y1="120" x2="200" y2="188" stroke="${GOLD}" stroke-width="2.2"/>
+<line x1="44" y1="190" x2="356" y2="190" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<rect x="78" y="164" width="76" height="24" fill="#130d18" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.4"/>
+<rect x="252" y="168" width="68" height="20" fill="#130d18" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.4"/>`;
+
+  scenes["ts-bed"] = () => `
+${stars(13, 55)}
+<circle cx="316" cy="56" r="26" fill="${VIOLET}" opacity="0.18" filter="HALO"/>
+<path d="M326 36 a22 22 0 1 0 0 38 a17 17 0 1 1 0 -38z" fill="${INK}" opacity="0.9" filter="GLOW"/>
+<ellipse cx="200" cy="196" rx="134" ry="40" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M20 202 C92 168 158 224 228 190 S336 168 384 204" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 218 C92 184 158 240 228 206 S336 184 384 220" fill="none" stroke="${RED}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+
+  scenes["ts-ink"] = () => `
+<rect x="86" y="42" width="228" height="168" rx="4" fill="#110c15" stroke="${INK}" stroke-opacity="0.5" stroke-width="1.6"/>
+<g stroke="${INK}" stroke-opacity="0.28" stroke-width="1.2">
+  <line x1="112" y1="74" x2="288" y2="74"/><line x1="112" y1="98" x2="274" y2="98"/><line x1="112" y1="122" x2="282" y2="122"/>
+</g>
+<ellipse cx="212" cy="148" rx="54" ry="26" fill="${RED}" opacity="0.28" filter="HALO"/>
+<path d="M168 154 c16 -22 52 -24 72 -6 c18 14 4 36 -26 34 c-28 -2 -58 -12 -46 -28z" fill="${RED}" filter="GLOW"/>`;
+
+  scenes["ts-stairs"] = () => `
+<g stroke="${INK}" stroke-opacity="0.4" stroke-width="1.8">
+  ${[0,1,2,3,4,5,6,7].map(i => `<line x1="${40 + i*14}" y1="${234 - i*22}" x2="${360 - i*14}" y2="${234 - i*22}"/>`).join("")}
+</g>
+<ellipse cx="164" cy="74" rx="28" ry="12" fill="${AMBER}" opacity="0.3" filter="HALO"/>
+<ellipse cx="236" cy="74" rx="28" ry="12" fill="${AMBER}" opacity="0.3" filter="HALO"/>
+<circle cx="164" cy="74" r="5" fill="${AMBER}" filter="GLOW"/><circle cx="236" cy="74" r="5" fill="${AMBER}" filter="GLOW"/>`;
+
+  scenes["ts-trial"] = () => `
+<ellipse cx="200" cy="128" rx="112" ry="52" fill="${CYAN}" opacity="0.16" filter="HALO"/>
+<g fill="none" stroke="${CYAN}" stroke-width="2.2" filter="GLOW">
+  <circle cx="164" cy="128" r="28"/><circle cx="236" cy="128" r="28"/>
+  <line x1="192" y1="128" x2="208" y2="128"/>
+</g>
+<path d="M84 196 H316" stroke="${PINK}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["ts-quill"] = () => `
+<ellipse cx="200" cy="126" rx="108" ry="56" fill="${PINK}" opacity="0.16" filter="HALO"/>
+<path d="M116 196 C158 140 218 82 296 48 C276 106 232 152 152 184 Z" fill="#140b16" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<path d="M98 208 L292 52" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>
+<path d="M74 214 C128 204 182 224 246 210 S324 202 352 214" fill="none" stroke="${RED}" stroke-width="2.2" filter="GLOW"/>`;
+
+  // ---------- Ilustrações exclusivas de "Coroa de Sal" ----------
+  scenes["cs-cliff"] = () => `
+${rain(41, 70, INK, 0.16)}
+<path d="M0 116 L112 96 L168 188 L224 250 H0z" fill="#06070c" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.6"/>
+<path d="M294 0 l-18 46 h14 l-22 54" fill="none" stroke="${CYAN}" stroke-width="1.8" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-width="1.8" fill="none" filter="GLOW">
+  <path d="M150 202 q30 -12 60 0 t60 0 t60 0 t70 0"/>
+  <path d="M170 226 q32 -10 64 0 t64 0 t102 0" stroke-opacity="0.6"/>
+</g>`;
+
+  scenes["cs-factory"] = () => `
+<path d="M44 206 V122 L98 92 V122 L152 92 V122 L206 92 V206z" fill="#09080f" stroke="${INK}" stroke-opacity="0.48" stroke-width="1.6"/>
+<rect x="252" y="54" width="22" height="152" fill="#09080f" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<g fill="${AMBER}" fill-opacity="0.4" stroke="${AMBER}" stroke-width="1.2" filter="GLOW">
+  <rect x="66" y="142" width="20" height="26"/><rect x="116" y="142" width="20" height="26"/><rect x="166" y="142" width="20" height="26"/>
+</g>
+<g stroke="${CYAN}" stroke-opacity="0.45" fill="none"><path d="M0 222 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>`;
+
+  scenes["cs-harbor"] = () => `
+<ellipse cx="200" cy="166" rx="164" ry="38" fill="${CYAN}" opacity="0.14" filter="HALO"/>
+<path d="M74 172 L106 140 H244 L274 172 Q174 188 74 172z" fill="#080a12" stroke="${CYAN}" stroke-width="2" filter="GLOW"/>
+<line x1="174" y1="68" x2="174" y2="140" stroke="${INK}" stroke-opacity="0.6" stroke-width="2"/>
+<path d="M174 74 L234 128 H174z" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-opacity="0.42" fill="none">
+  <path d="M0 198 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
+  <path d="M0 220 q30 -5 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
+</g>`;
+
+  scenes["cs-fog"] = () => `
+<path d="M180 94 L20 250 M220 94 L380 250" fill="none" stroke="${INK}" stroke-opacity="0.38" stroke-width="1.6"/>
+<ellipse cx="200" cy="144" rx="180" ry="34" fill="${INK}" opacity="0.10" filter="HALO"/>
+<g filter="GLOW">
+  <circle cx="72" cy="186" r="14" fill="${VIOLET}"/><circle cx="96" cy="204" r="11" fill="${CYAN}"/>
+  <circle cx="328" cy="186" r="14" fill="${VIOLET}"/><circle cx="304" cy="204" r="11" fill="${CYAN}"/>
+</g>
+<circle cx="176" cy="128" r="5" fill="${AMBER}" filter="GLOW"/><circle cx="224" cy="128" r="5" fill="${AMBER}" filter="GLOW"/>`;
+
+  scenes["cs-springs"] = () => `
+${stars(77, 65)}
+<ellipse cx="200" cy="184" rx="146" ry="42" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="200" cy="184" rx="134" ry="34" fill="#07121b" stroke="${CYAN}" stroke-width="2" filter="GLOW"/>
+<g fill="none" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.8" filter="GLOW">
+  <path d="M138 164 c-12 -22 14 -34 2 -56"/>
+  <path d="M200 156 c-14 -26 14 -40 2 -66"/>
+  <path d="M262 164 c-12 -22 14 -34 2 -56"/>
+</g>`;
+
+  scenes["cs-steam"] = () => `
+<ellipse cx="200" cy="142" rx="132" ry="68" fill="${PINK}" opacity="0.2" filter="HALO"/>
+<g stroke="${PINK}" stroke-width="1.8" fill="none" filter="GLOW">
+  <circle cx="200" cy="176" r="32"/><circle cx="200" cy="176" r="58" stroke-opacity="0.55"/><circle cx="200" cy="176" r="86" stroke-opacity="0.3"/>
+</g>
+<g fill="none" stroke="${CYAN}" stroke-opacity="0.55" stroke-width="1.6">
+  <path d="M110 120 c-10 -24 14 -36 4 -60 M200 108 c-12 -26 14 -40 2 -66 M290 120 c-10 -24 14 -36 4 -60"/>
+</g>`;
+
+  scenes["cs-bed"] = () => `
+<ellipse cx="200" cy="166" rx="124" ry="52" fill="${AMBER}" opacity="0.2" filter="HALO"/>
+<rect x="136" y="42" width="128" height="96" fill="#08070d" stroke="${AMBER}" stroke-opacity="0.55" stroke-width="1.8"/>
+<path d="M188 138 c-8 -20 8 -30 4 -48 c14 12 16 26 12 36 c12 8 14 20 8 28z" fill="${AMBER}" filter="GLOW"/>
+<path d="M20 206 C92 172 158 226 228 192 S336 172 384 206" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 220 C92 186 158 240 228 206 S336 186 384 220" fill="none" stroke="${RED}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+
+  scenes["cs-crates"] = () => `
+<g fill="#0b0912" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.5">
+  <rect x="44" y="132" width="96" height="84"/><rect x="152" y="152" width="84" height="64"/><rect x="254" y="122" width="102" height="94"/>
+</g>
+<path d="M74 68 L280 150 L248 202 L58 98z" fill="${AMBER}" opacity="0.16" filter="HALO"/>
+<circle cx="68" cy="82" r="7" fill="${AMBER}" filter="GLOW"/>`;
+
+  scenes["cs-storm"] = () => `
+${rain(61, 85, CYAN, 0.22)}
+<path d="M168 232 L182 88 H218 L232 232z" fill="#0a0910" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.6"/>
+<circle cx="200" cy="76" r="16" fill="${GOLD}" filter="GLOW"/>
+<path d="M200 76 L0 30 V120 z M200 76 L400 30 V120 z" fill="${GOLD}" opacity="0.12" filter="HALO"/>
+<g stroke="${CYAN}" stroke-width="1.8" fill="none" filter="GLOW"><path d="M0 232 q30 -10 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>`;
+
+  scenes["cs-boat"] = () => `
+<ellipse cx="94" cy="146" rx="84" ry="44" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="306" cy="146" rx="84" ry="44" fill="${RED}" opacity="0.22" filter="HALO"/>
+<path d="M106 176 L138 144 H272 L298 176 Q202 194 106 176z" fill="#08070f" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-width="1.6" fill="none" filter="GLOW">
+  <path d="M0 198 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
+  <path d="M0 220 q30 -5 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-opacity="0.5"/>
+</g>`;
+
+  scenes["cs-island"] = () => `
+<circle cx="200" cy="76" r="42" fill="${GOLD}" opacity="0.22" filter="HALO"/>
+<circle cx="200" cy="76" r="20" fill="${GOLD}" opacity="0.88" filter="GLOW"/>
+<path d="M0 176 Q96 106 196 154 Q296 102 400 172 V250 H0z" fill="#070d12" stroke="${CYAN}" stroke-opacity="0.6" stroke-width="1.8" filter="GLOW"/>
+<ellipse cx="200" cy="196" rx="116" ry="26" fill="#07131e" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>`;
+
+  // ---------- Ilustrações exclusivas de "Máscara de Veludo" ----------
+  scenes["mv-seal"] = () => `
+<g transform="translate(86 58) rotate(-4)">
+  <rect x="0" y="0" width="228" height="138" rx="6" fill="#0d0812" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+  <path d="M0 0 L114 78 L228 0" fill="none" stroke="${PINK}" stroke-width="1.6" filter="GLOW"/>
+  <circle cx="114" cy="78" r="18" fill="${RED}" filter="GLOW"/>
+  <circle cx="114" cy="78" r="11" fill="none" stroke="#440014" stroke-width="1.6"/>
+</g>`;
+
+  scenes["mv-column"] = () => `
+<rect x="82" y="34" width="236" height="148" rx="8" fill="#090812" stroke="${CYAN}" stroke-width="2" filter="GLOW"/>
+<g stroke="${INK}" stroke-opacity="0.45" stroke-width="1.6">
+  <line x1="108" y1="68" x2="292" y2="68" stroke="${PINK}" stroke-width="2.2"/>
+  <line x1="108" y1="96" x2="278" y2="96"/><line x1="108" y1="118" x2="262" y2="118"/><line x1="108" y1="140" x2="230" y2="140"/>
+</g>
+<path d="M56 196 H344" stroke="${INK}" stroke-opacity="0.45" stroke-width="3"/>`;
+
+  scenes["mv-palace"] = () => `
+${stars(33, 50)}
+<path d="M56 196 V108 L112 78 H288 L344 108 V196z" fill="#0a0712" stroke="${GOLD}" stroke-opacity="0.65" stroke-width="1.6" filter="GLOW"/>
+<g fill="${AMBER}" fill-opacity="0.45" stroke="${AMBER}" stroke-width="1.4" filter="GLOW">
+  ${[96,144,192,240,288].map(x => `<rect x="${x}" y="122" width="18" height="34" rx="9"/>`).join("")}
+</g>
+<g stroke="${CYAN}" stroke-opacity="0.4" fill="none"><path d="M0 218 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>`;
+
+  scenes["mv-mask"] = () => `
+<ellipse cx="200" cy="124" rx="106" ry="64" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M74 114 C98 76 158 80 200 108 C242 80 302 76 326 114 C308 158 252 170 200 138 C148 170 92 158 74 114z" fill="#0d0610" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M112 114 c14 -12 38 -12 48 6 c-14 12 -34 10 -48 -6z M240 120 c10 -18 34 -18 48 -6 c-14 16 -34 18 -48 6z" fill="#000" stroke="${GOLD}" stroke-width="1.8"/>`;
+
+  scenes["mv-office"] = () => `
+<rect x="44" y="22" width="312" height="196" fill="#070914" stroke="${CYAN}" stroke-opacity="0.45" stroke-width="1.6"/>
+<line x1="148" y1="22" x2="148" y2="218" stroke="${CYAN}" stroke-opacity="0.28" stroke-width="1.2"/>
+<line x1="252" y1="22" x2="252" y2="218" stroke="${CYAN}" stroke-opacity="0.28" stroke-width="1.2"/>
+<path d="M268 218 c-2 -38 -10 -60 -26 -70 c6 -12 4 -28 -10 -34 c-14 -6 -24 6 -24 20 c0 10 4 16 8 20 c-14 10 -20 26 -22 64z" fill="#050408" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.4"/>`;
+
+  scenes["mv-pact"] = () => `
+<ellipse cx="200" cy="126" rx="112" ry="48" fill="${RED}" opacity="0.18" filter="HALO"/>
+<path d="M24 148 C96 102 156 176 214 134 S316 96 380 144" fill="none" stroke="${RED}" stroke-width="10" stroke-linecap="round" opacity="0.28" filter="HALO"/>
+<path d="M24 148 C96 102 156 176 214 134 S316 96 380 144" fill="none" stroke="${PINK}" stroke-width="2.2" filter="GLOW"/>
+<g fill="none" stroke="${GOLD}" stroke-width="2.4" filter="GLOW">
+  <circle cx="148" cy="112" r="20"/><path d="M168 112 H256 M228 112 v16 h10 v-10 h10 v14"/>
+</g>`;
+
+  scenes["mv-bed"] = () => `
+<g>${[[84,154],[316,154]].map(([x,y]) => `<ellipse cx="${x}" cy="${y-14}" rx="20" ry="18" fill="${AMBER}" opacity="0.22" filter="HALO"/><rect x="${x-6}" y="${y}" width="12" height="44" fill="#efe2cf" opacity="0.88"/><path d="M${x} ${y-18} c5 6 5 12 0 17 c-5 -5 -5 -11 0 -17z" fill="${AMBER}" filter="GLOW"/>`).join("")}</g>
+<path d="M148 94 C162 72 184 74 200 88 C216 74 238 72 252 94 C242 114 218 118 200 102 C182 118 158 114 148 94z" fill="#0d0610" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>
+<path d="M20 212 C90 178 156 230 226 196 S336 176 384 210" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>`;
+
+  scenes["mv-voice"] = () => `
+<ellipse cx="200" cy="126" rx="84" ry="92" fill="#0a0812" stroke="${PINK}" stroke-width="2.2" filter="GLOW"/>
+<path d="M196 36 L178 116 L222 148 L194 216 M178 116 L124 98 M222 148 L278 134" fill="none" stroke="${INK}" stroke-opacity="0.7" stroke-width="1.6" filter="GLOW"/>`;
+
+  scenes["mv-club"] = () => `
+<rect x="136" y="46" width="128" height="162" rx="6" fill="#080a14" stroke="${CYAN}" stroke-width="2" filter="GLOW"/>
+<g fill="${CYAN}" filter="GLOW">
+  <circle cx="164" cy="78" r="4"/><circle cx="182" cy="78" r="4"/><rect x="202" y="74" width="42" height="8" rx="2"/>
+  <circle cx="164" cy="116" r="4" fill="${RED}"/><rect x="202" y="112" width="42" height="8" rx="2" fill="${PINK}"/>
+  <circle cx="164" cy="154" r="4"/><rect x="202" y="150" width="42" height="8" rx="2"/>
+</g>`;
+
+  scenes["mv-expose"] = () => `
+<ellipse cx="96" cy="176" rx="86" ry="42" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="304" cy="176" rx="86" ry="42" fill="${RED}" opacity="0.22" filter="HALO"/>
+<rect x="96" y="42" width="208" height="126" rx="6" fill="#0b0813" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<text x="200" y="96" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="22" letter-spacing="3" fill="${RED}" filter="GLOW">EXPOSTO</text>
+<line x1="126" y1="122" x2="274" y2="122" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.6"/>`;
+
+  scenes["mv-dawn"] = () => `
+<circle cx="200" cy="108" r="54" fill="${GOLD}" opacity="0.24" filter="HALO"/>
+<path d="M164 156 a36 36 0 0 1 72 0 z" fill="${GOLD}" opacity="0.88" filter="GLOW"/>
+<line x1="0" y1="156" x2="400" y2="156" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<g stroke="${CYAN}" stroke-opacity="0.45" fill="none">
+  ${[176,196,216,236].map((y,i) => `<path d="M0 ${y} q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="${1.6 - i*0.25}"/>`).join("")}
+</g>`;
+
+  // ---------- Ilustrações exclusivas de "Notas em Vermelho" ----------
+  scenes["nv-score"] = () => `
+<g stroke="${INK}" stroke-opacity="0.35" stroke-width="1.2">
+  ${[78,94,110,126,142,158].map(y => `<line x1="24" y1="${y}" x2="376" y2="${y}"/>`).join("")}
+</g>
+<g fill="${RED}" stroke="${RED}" stroke-width="2" filter="GLOW">
+  <ellipse cx="116" cy="142" rx="9" ry="7"/><line x1="124" y1="142" x2="124" y2="84"/>
+  <ellipse cx="192" cy="110" rx="9" ry="7"/><line x1="200" y1="110" x2="200" y2="56"/>
+  <ellipse cx="276" cy="126" rx="9" ry="7"/><line x1="284" y1="126" x2="284" y2="68"/>
+  <path d="M124 84 L200 56 L284 68" fill="none" stroke-width="3"/>
+</g>`;
+
+  scenes["nv-stage"] = () => `
+<path d="M200 0 L96 220 H304 z" fill="${AMBER}" opacity="0.16" filter="HALO"/>
+<ellipse cx="200" cy="216" rx="108" ry="18" fill="${AMBER}" opacity="0.28" filter="HALO"/>
+<ellipse cx="200" cy="216" rx="92" ry="14" fill="none" stroke="${GOLD}" stroke-width="1.8" filter="GLOW"/>
+<path d="M196 154 v52 M180 156 h32" stroke="${PINK}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["nv-alley"] = () => `
+${rain(59, 85, INK, 0.18)}
+<path d="M0 250 V40 L124 94 V250 M400 250 V40 L276 94 V250" fill="#07060b" stroke="${INK}" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="200" cy="96" r="32" fill="${AMBER}" opacity="0.26" filter="HALO"/>
+<circle cx="200" cy="96" r="6" fill="${AMBER}" filter="GLOW"/>
+<path d="M174 250 c2 -34 10 -54 26 -62 c-6 -10 -4 -24 8 -30 c12 -6 22 4 22 18 c0 8 -4 14 -8 18 c14 8 20 22 22 56z" fill="#050408" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.4"/>`;
+
+  scenes["nv-box"] = () => `
+<path d="M56 250 V66 C56 32 344 32 344 66 V250" fill="#14060c" stroke="${RED}" stroke-width="2.4" filter="GLOW"/>
+<path d="M56 66 Q128 134 102 250 M344 66 Q272 134 298 250" fill="#1c0710" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>
+<line x1="94" y1="214" x2="306" y2="214" stroke="${GOLD}" stroke-width="2.4" filter="GLOW"/>`;
+
+  scenes["nv-violin"] = () => `
+<ellipse cx="200" cy="126" rx="92" ry="72" fill="${RED}" opacity="0.16" filter="HALO"/>
+<g transform="rotate(24 200 126)" fill="#12080d" stroke="${PINK}" stroke-width="2.2" filter="GLOW">
+  <path d="M200 54 c22 0 32 18 22 36 c-6 10 -6 18 4 26 c18 14 14 48 -26 48 c-40 0 -44 -34 -26 -48 c10 -8 10 -16 4 -26 c-10 -18 0 -36 22 -36z"/>
+  <line x1="200" y1="22" x2="200" y2="164" stroke="${GOLD}" stroke-width="2"/>
+</g>
+<line x1="98" y1="196" x2="306" y2="56" stroke="${INK}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["nv-dressing"] = () => `
+<rect x="88" y="34" width="224" height="168" rx="6" fill="#0b0812" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<g fill="${GOLD}" filter="GLOW">
+  ${[108,144,180,216,252,292].map(x => `<circle cx="${x}" cy="48" r="4"/>`).join("")}
+  ${[82,118,154,186].map(y => `<circle cx="102" cy="${y}" r="4"/><circle cx="298" cy="${y}" r="4"/>`).join("")}
+</g>
+<ellipse cx="200" cy="122" rx="56" ry="44" fill="${AMBER}" opacity="0.16" filter="HALO"/>`;
+
+  scenes["nv-bed"] = () => `
+${rain(43, 60, INK, 0.14)}
+<rect x="56" y="22" width="288" height="122" fill="#070813" stroke="${VIOLET}" stroke-opacity="0.5" stroke-width="1.6"/>
+<ellipse cx="200" cy="194" rx="132" ry="38" fill="${RED}" opacity="0.18" filter="HALO"/>
+<path d="M20 206 C90 172 156 226 226 192 S336 172 384 206" fill="none" stroke="${RED}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 220 C90 186 156 240 226 206 S336 186 384 220" fill="none" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.5"/>`;
+
+  scenes["nv-strings"] = () => `
+<g stroke="${INK}" stroke-opacity="0.5" stroke-width="1.4">
+  <line x1="40" y1="84" x2="360" y2="84"/><line x1="40" y1="112" x2="360" y2="112"/><line x1="40" y1="168" x2="360" y2="168"/>
+</g>
+<path d="M40 140 H176 c14 -16 26 -24 38 -8 M360 140 H224 c-14 18 -26 24 -38 8" fill="none" stroke="${RED}" stroke-width="2.6" filter="GLOW"/>`;
+
+  scenes["nv-theater"] = () => `
+<circle cx="200" cy="112" r="78" fill="${INK}" opacity="0.22" filter="HALO"/>
+<g stroke="${INK}" stroke-width="2" filter="GLOW">
+  <line x1="200" y1="30" x2="200" y2="194"/><line x1="118" y1="112" x2="282" y2="112"/>
+  <line x1="142" y1="54" x2="258" y2="170"/><line x1="258" y1="54" x2="142" y2="170"/>
+</g>
+<path d="M34 250 V24 M366 250 V24" stroke="${RED}" stroke-width="4" filter="GLOW"/>`;
+
+  scenes["nv-curtain"] = () => `
+<ellipse cx="96" cy="172" rx="84" ry="44" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="304" cy="172" rx="84" ry="44" fill="${RED}" opacity="0.22" filter="HALO"/>
+<path d="M0 0 H148 Q112 126 142 250 H0z M400 0 H252 Q288 126 258 250 H400z" fill="#18060d" stroke="${RED}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["nv-encore"] = () => `
+<ellipse cx="200" cy="126" rx="134" ry="68" fill="${GOLD}" opacity="0.2" filter="HALO"/>
+<g fill="none" stroke="${GOLD}" stroke-width="2" filter="GLOW">
+  <path d="M64 188 Q200 132 336 188"/><path d="M40 218 Q200 162 360 218" stroke-opacity="0.5"/>
+</g>
+<g fill="${PINK}" filter="GLOW">
+  <circle cx="152" cy="96" r="6"/><line x1="158" y1="96" x2="158" y2="54" stroke="${PINK}" stroke-width="2"/>
+  <circle cx="242" cy="84" r="6"/><line x1="248" y1="84" x2="248" y2="42" stroke="${PINK}" stroke-width="2"/>
+</g>`;
+
+  // ---------- Ilustrações exclusivas de "Horas Mortas" ----------
+  scenes["hm-gears"] = () => `
+<g fill="none" stroke="${GOLD}" stroke-width="2.2" filter="GLOW">
+  <circle cx="164" cy="126" r="46" stroke-dasharray="10 6"/><circle cx="164" cy="126" r="24"/>
+  <circle cx="256" cy="144" r="32" stroke="${PINK}" stroke-dasharray="8 5"/><circle cx="256" cy="144" r="14" stroke="${PINK}"/>
+</g>
+<circle cx="164" cy="126" r="6" fill="${GOLD}"/><circle cx="256" cy="144" r="5" fill="${PINK}"/>`;
+
+  scenes["hm-shop"] = () => `
+<ellipse cx="200" cy="126" rx="92" ry="64" fill="${AMBER}" opacity="0.2" filter="HALO"/>
+<circle cx="192" cy="116" r="46" fill="#0d0a14" stroke="${GOLD}" stroke-width="2.4" filter="GLOW"/>
+<line x1="226" y1="150" x2="276" y2="202" stroke="${GOLD}" stroke-width="5" stroke-linecap="round" filter="GLOW"/>
+<line x1="192" y1="116" x2="192" y2="86" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<line x1="192" y1="116" x2="216" y2="128" stroke="${PINK}" stroke-width="2" filter="GLOW"/>`;
+
+  scenes["hm-alfama"] = () => `
+${stars(67, 45)}
+<path d="M20 250 V94 L82 66 V250 M380 250 V84 L314 58 V250" fill="#08070f" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+<g stroke="${AMBER}" stroke-opacity="0.55" stroke-width="1.8">
+  ${[0,1,2,3,4,5].map(i => `<line x1="${124+i*8}" y1="${234-i*20}" x2="${276-i*8}" y2="${234-i*20}"/>`).join("")}
+</g>
+<circle cx="200" cy="74" r="18" fill="${AMBER}" opacity="0.28" filter="HALO"/><circle cx="200" cy="74" r="5" fill="${AMBER}" filter="GLOW"/>`;
+
+  scenes["hm-plan"] = () => `
+<rect x="44" y="30" width="312" height="190" fill="#08101c" stroke="${CYAN}" stroke-width="1.8" filter="GLOW"/>
+<g fill="none" stroke="${CYAN}" stroke-opacity="0.45" stroke-width="1.3">
+  <rect x="76" y="60" width="248" height="130"/><line x1="164" y1="60" x2="164" y2="190"/><line x1="244" y1="60" x2="244" y2="190"/>
+</g>
+<circle cx="284" cy="124" r="18" fill="none" stroke="${RED}" stroke-width="2.2" filter="GLOW"/>
+<path d="M98 162 L182 124 L266 124" fill="none" stroke="${GOLD}" stroke-width="2" stroke-dasharray="5 4" filter="GLOW"/>`;
+
+  scenes["hm-rooftop"] = () => `
+${stars(89, 55)}
+<circle cx="312" cy="52" r="24" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<circle cx="312" cy="52" r="16" fill="${INK}" opacity="0.9" filter="GLOW"/>
+<path d="M0 196 L68 144 L138 192 L212 136 L286 184 L352 146 L400 182 V250 H0z" fill="#07060c" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.6"/>`;
+
+  scenes["hm-workshop"] = () => `
+<ellipse cx="200" cy="144" rx="116" ry="52" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+<line x1="36" y1="204" x2="364" y2="204" stroke="${GOLD}" stroke-width="2" filter="GLOW"/>
+<circle cx="146" cy="168" r="26" fill="#0e0a12" stroke="${GOLD}" stroke-width="2" filter="GLOW"/>
+<rect x="266" y="144" width="14" height="58" fill="#efe2cf" opacity="0.88"/>
+<path d="M273 124 c6 7 6 13 0 19 c-6 -6 -6 -12 0 -19z" fill="${AMBER}" filter="GLOW"/>`;
+
+  scenes["hm-bed"] = () => `
+${stars(23, 50)}
+<circle cx="200" cy="76" r="26" fill="none" stroke="${GOLD}" stroke-width="2" filter="GLOW"/>
+<line x1="200" y1="76" x2="200" y2="58" stroke="${RED}" stroke-width="2"/><line x1="200" y1="76" x2="214" y2="76" stroke="${RED}" stroke-width="2"/>
+<ellipse cx="200" cy="196" rx="132" ry="38" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M20 206 C90 172 156 226 226 192 S336 172 384 206" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>`;
+
+  scenes["hm-vault"] = () => `
+<circle cx="200" cy="126" r="74" fill="#080812" stroke="${CYAN}" stroke-width="2.2" filter="GLOW"/>
+<line x1="30" y1="54" x2="370" y2="198" stroke="${RED}" stroke-width="2" filter="GLOW"/>
+<line x1="370" y1="68" x2="30" y2="188" stroke="${RED}" stroke-width="1.6" stroke-opacity="0.7" filter="GLOW"/>
+<circle cx="200" cy="126" r="22" fill="none" stroke="${GOLD}" stroke-width="2.4" filter="GLOW"/>`;
+
+  scenes["hm-betrayal"] = () => `
+<ellipse cx="200" cy="126" rx="88" ry="62" fill="${RED}" opacity="0.2" filter="HALO"/>
+<path d="M200 54 L268 126 L200 198 L132 126 Z" fill="#0d0812" stroke="${GOLD}" stroke-width="2.4" filter="GLOW"/>
+<path d="M200 54 V198 M132 126 H268" stroke="${PINK}" stroke-opacity="0.6" stroke-width="1.4"/>`;
+
+  scenes["hm-heist"] = () => `
+<ellipse cx="96" cy="176" rx="86" ry="42" fill="${CYAN}" opacity="0.22" filter="HALO"/>
+<ellipse cx="304" cy="176" rx="86" ry="42" fill="${RED}" opacity="0.22" filter="HALO"/>
+<path d="M0 186 L74 134 L152 178 L234 128 L314 174 L400 140 V250 H0z" fill="#07060d" stroke="${INK}" stroke-opacity="0.45" stroke-width="1.5"/>
+<g stroke="${CYAN}" stroke-opacity="0.4" fill="none"><path d="M0 226 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/></g>`;
+
+  scenes["hm-watch"] = () => `
+<circle cx="200" cy="134" r="68" fill="${GOLD}" opacity="0.16" filter="HALO"/>
+<circle cx="200" cy="134" r="56" fill="#0d0a12" stroke="${GOLD}" stroke-width="2.6" filter="GLOW"/>
+<circle cx="200" cy="134" r="46" fill="none" stroke="${PINK}" stroke-opacity="0.5" stroke-width="1.2"/>
+<path d="M188 76 v-14 h24 v14 M200 52 a12 12 0 1 1 0.1 0" fill="none" stroke="${GOLD}" stroke-width="2.2" filter="GLOW"/>
+<line x1="200" y1="134" x2="200" y2="96" stroke="${PINK}" stroke-width="2.4" stroke-linecap="round" filter="GLOW"/>
+<line x1="200" y1="134" x2="230" y2="148" stroke="${RED}" stroke-width="2" stroke-linecap="round" filter="GLOW"/>`;
+
   const palettes = {
     storm: ["#100a16", "#040306"],
     door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
@@ -903,7 +1402,31 @@ ${rain(83, 75, INK, 0.16)}
     "vc-pier": ["#110b16", "#040307"],
     "vc-storm": ["#090e1a", "#030408"],
     "vc-river": ["#0b0e1c", "#040308"],
-    "vc-hearth": ["#1a0b09", "#050203"]
+    "vc-hearth": ["#1a0b09", "#050203"],
+    "dc-atelier": ["#150b12", "#050205"], "dc-card": ["#1a070d", "#050204"], "dc-club": ["#130814", "#040206"],
+    "dc-gallery": ["#170f0c", "#050305"], "dc-rain": ["#0a0c1b", "#030308"], "dc-velvet": ["#1c0810", "#050204"],
+    "dc-bed": ["#150814", "#040206"], "dc-vault": ["#0b0f1b", "#030408"], "dc-swap": ["#140a14", "#040206"],
+    "dc-auction": ["#0d0d1a", "#040307"], "dc-lisbon": ["#19100b", "#050304"],
+    "ts-queima": ["#19080b", "#050204"], "ts-court": ["#120c14", "#040306"], "ts-library": ["#170e0b", "#050304"],
+    "ts-bridge": ["#0a0e1b", "#030408"], "ts-rain": ["#0c0a18", "#030307"], "ts-desk": ["#0a1412", "#030506"],
+    "ts-bed": ["#140916", "#040206"], "ts-ink": ["#1a080d", "#050204"], "ts-stairs": ["#120b14", "#040306"],
+    "ts-trial": ["#0b101b", "#030408"], "ts-quill": ["#170912", "#050205"],
+    "cs-cliff": ["#090f1c", "#030408"], "cs-factory": ["#120c14", "#040306"], "cs-harbor": ["#08121c", "#030508"],
+    "cs-fog": ["#0e0c1a", "#030307"], "cs-springs": ["#08131d", "#030508"], "cs-steam": ["#160914", "#040206"],
+    "cs-bed": ["#180b0d", "#050204"], "cs-crates": ["#130d10", "#040305"], "cs-storm": ["#0a111e", "#030408"],
+    "cs-boat": ["#0b0e1c", "#030408"], "cs-island": ["#0a1418", "#030507"],
+    "mv-seal": ["#19070e", "#050204"], "mv-column": ["#0a101b", "#030408"], "mv-palace": ["#130b18", "#040307"],
+    "mv-mask": ["#180713", "#050205"], "mv-office": ["#090e1a", "#030408"], "mv-pact": ["#1a080f", "#050204"],
+    "mv-bed": ["#170911", "#050205"], "mv-voice": ["#120a18", "#040307"], "mv-club": ["#09101c", "#030408"],
+    "mv-expose": ["#140914", "#040206"], "mv-dawn": ["#19100c", "#050305"],
+    "nv-score": ["#19070c", "#050204"], "nv-stage": ["#17100b", "#050304"], "nv-alley": ["#0e0a14", "#030306"],
+    "nv-box": ["#1c060e", "#050204"], "nv-violin": ["#180811", "#050205"], "nv-dressing": ["#160b14", "#040306"],
+    "nv-bed": ["#160812", "#040205"], "nv-strings": ["#18080d", "#050204"], "nv-theater": ["#130a12", "#040306"],
+    "nv-curtain": ["#1b070e", "#050204"], "nv-encore": ["#19100b", "#050304"],
+    "hm-gears": ["#160f0b", "#050304"], "hm-shop": ["#170f0c", "#050305"], "hm-alfama": ["#110b16", "#040307"],
+    "hm-plan": ["#08111e", "#030408"], "hm-rooftop": ["#100918", "#040206"], "hm-workshop": ["#180e0a", "#050304"],
+    "hm-bed": ["#160912", "#040205"], "hm-vault": ["#0b0e1c", "#030408"], "hm-betrayal": ["#1a080e", "#050204"],
+    "hm-heist": ["#0b0d1b", "#030408"], "hm-watch": ["#18100b", "#050304"]
   };
 
   window.renderArt = function (key) {
