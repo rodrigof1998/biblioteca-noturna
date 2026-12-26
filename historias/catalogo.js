@@ -45,6 +45,16 @@ self.BIBLIOTECA = {
         "capitulos-07-08.js",
         "capitulos-09-10.js"
       ]
+    },
+    {
+      id: "vinho-e-cinza",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
     }
   ]
 };
