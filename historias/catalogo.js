@@ -55,6 +55,66 @@ self.BIBLIOTECA = {
         "capitulos-07-08.js",
         "capitulos-09-10.js"
       ]
+    },
+    {
+      id: "dama-de-copas",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
+    },
+    {
+      id: "tinta-e-sangue",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
+    },
+    {
+      id: "coroa-de-sal",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
+    },
+    {
+      id: "mascara-de-veludo",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
+    },
+    {
+      id: "notas-em-vermelho",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
+    },
+    {
+      id: "horas-mortas",
+      ficheiros: [
+        "livro.js",
+        "capitulos-01-03.js",
+        "capitulos-04-06.js",
+        "capitulos-07-08.js",
+        "capitulos-09-10.js"
+      ]
     }
   ]
 };
