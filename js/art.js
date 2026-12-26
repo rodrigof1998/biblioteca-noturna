@@ -710,6 +710,150 @@ ${rain(67, 85, INK, 0.18)}
 <path d="M104 176 Q152 146 200 162 T296 154 V222 H104z" fill="#09070d" stroke="${INK}" stroke-opacity="0.3" stroke-width="1.2"/>
 <path d="M182 222 v-26 c0 -6 4 -10 9 -10 s9 4 9 10 v26 M200 222 v-30 c0 -6 4 -10 9 -10 s9 4 9 10 v30" fill="#060409" stroke="${PINK}" stroke-opacity="0.55" stroke-width="1.2"/>`;
 
+  // ---------- Ilustrações exclusivas de "Vinho e Cinza" ----------
+
+  // Prólogo — incêndio nos armazéns junto ao Douro e cinzas a subir na noite
+  scenes["vc-ash"] = () => `
+<ellipse cx="200" cy="176" rx="160" ry="56" fill="${RED}" opacity="0.32" filter="HALO"/>
+<path d="M48 186 V112 L120 82 H280 L352 112 V186z" fill="#0a0608" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+<g filter="GLOW">
+  <path d="M116 186 c-12 -32 12 -46 6 -78 c20 20 22 40 16 56 c8 -12 10 -26 6 -38 c22 22 26 44 18 60z" fill="${RED}"/>
+  <path d="M214 186 c-14 -38 14 -56 8 -92 c24 24 26 46 20 66 c10 -14 12 -30 8 -44 c26 26 30 54 20 70z" fill="${AMBER}"/>
+</g>
+<g stroke="${RED}" stroke-opacity="0.45" fill="none">
+  ${[198,212,226,240].map((y,i) => `<path d="M0 ${y} q30 -5 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="${1.5 - i*0.25}"/>`).join("")}
+</g>
+<g fill="${GOLD}" filter="GLOW">${[[96,62],[148,44],[202,32],[268,54],[318,74],[174,72]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="1.8" opacity="0.85"/>`).join("")}</g>`;
+
+  // Capa & Cap. 1 — socalcos do Alto Douro, rio negro e Quinta da Escarpa
+  scenes["vc-douro"] = () => `
+${stars(61, 45)}
+<circle cx="316" cy="54" r="24" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M326 34 a22 22 0 1 0 0 38 a17 17 0 1 1 0 -38z" fill="${INK}" opacity="0.9" filter="GLOW"/>
+<g fill="none" stroke="${PINK}" stroke-opacity="0.42" stroke-width="1.4">
+  <path d="M0 112 Q95 104 180 144"/><path d="M0 132 Q100 124 190 162"/>
+  <path d="M0 154 Q105 148 195 182"/><path d="M400 118 Q305 110 220 148"/>
+  <path d="M400 140 Q300 134 212 170"/><path d="M400 164 Q295 158 208 190"/>
+</g>
+<path d="M48 108 V78 L88 64 L128 78 V108z" fill="#0b0810" stroke="${INK}" stroke-opacity="0.55" stroke-width="1.4"/>
+<rect x="66" y="84" width="14" height="14" fill="${AMBER}" filter="GLOW"/><rect x="96" y="84" width="14" height="14" fill="${AMBER}" filter="GLOW"/>
+<path d="M182 146 C198 168 158 194 146 250 H258 C240 198 214 170 218 146z" fill="#070a14" stroke="${CYAN}" stroke-opacity="0.5" stroke-width="1.6" filter="GLOW"/>`;
+
+  // Cap. 2 — casamento sem flores: contrato assinado e aliança dourada
+  scenes["vc-ring"] = () => `
+<g transform="translate(110 42) rotate(-5)">
+  <rect x="0" y="0" width="166" height="172" rx="4" fill="#100b14" stroke="${INK}" stroke-opacity="0.48" stroke-width="1.5"/>
+  <g stroke="${INK}" stroke-opacity="0.3" stroke-width="1.2">
+    <line x1="22" y1="34" x2="142" y2="34"/><line x1="22" y1="54" x2="130" y2="54"/>
+    <line x1="22" y1="74" x2="140" y2="74"/><line x1="22" y1="94" x2="112" y2="94"/>
+  </g>
+  <path d="M24 142 q18 -14 34 0 t34 -4 t32 2" fill="none" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>
+</g>
+<circle cx="248" cy="148" r="44" fill="${GOLD}" opacity="0.16" filter="HALO"/>
+<circle cx="248" cy="148" r="28" fill="none" stroke="${GOLD}" stroke-width="4" filter="GLOW"/>
+<circle cx="248" cy="148" r="22" fill="none" stroke="${AMBER}" stroke-opacity="0.6" stroke-width="1.2"/>`;
+
+  // Cap. 3 — primeira noite à mesa de pedra: dois copos de vinho tinto e chuva lá fora
+  scenes["vc-table"] = () => `
+${rain(23, 55, INK, 0.14)}
+<rect x="108" y="20" width="184" height="136" fill="#080814" stroke="${VIOLET}" stroke-opacity="0.55" stroke-width="1.8" filter="GLOW"/>
+<line x1="200" y1="20" x2="200" y2="156" stroke="${VIOLET}" stroke-opacity="0.35" stroke-width="1.2"/>
+<line x1="36" y1="224" x2="364" y2="224" stroke="${INK}" stroke-opacity="0.45" stroke-width="2"/>
+<ellipse cx="200" cy="186" rx="108" ry="34" fill="${RED}" opacity="0.14" filter="HALO"/>
+<g fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW">
+  <path d="M116 144 c0 24 12 36 22 36 s22 -12 22 -36 z M138 180 v42 M122 222 h32"/>
+  <path d="M240 144 c0 24 12 36 22 36 s22 -12 22 -36 z M262 180 v42 M246 222 h32"/>
+</g>
+<path d="M120 164 c10 4 26 4 36 0 M244 164 c10 4 26 4 36 0" stroke="${RED}" stroke-width="2.6" filter="GLOW"/>`;
+
+  // Cap. 4 — chuva nas vinhas e casa de pedra dos guardas nos socalcos
+  scenes["vc-vines"] = () => `
+${rain(47, 85, CYAN, 0.22)}
+<g fill="none" stroke="${INK}" stroke-opacity="0.28" stroke-width="1.3">
+  <path d="M0 176 Q120 158 260 182 T400 174"/><path d="M0 202 Q130 184 265 208 T400 198"/>
+  <path d="M0 228 Q140 212 275 234 T400 226"/>
+</g>
+<path d="M138 186 V118 L200 84 L262 118 V186z" fill="#0a080f" stroke="${PINK}" stroke-opacity="0.65" stroke-width="1.8" filter="GLOW"/>
+<rect x="184" y="132" width="32" height="54" fill="${AMBER}" fill-opacity="0.24" stroke="${AMBER}" stroke-width="1.8" filter="GLOW"/>
+<ellipse cx="200" cy="156" rx="40" ry="30" fill="${AMBER}" opacity="0.2" filter="HALO"/>`;
+
+  // Cap. 5 — cave das barricas de carvalho sob luz quente
+  scenes["vc-cellar"] = () => `
+<path d="M32 250 V106 a168 92 0 0 1 336 0 V250" fill="#08060c" stroke="${INK}" stroke-opacity="0.32" stroke-width="1.6"/>
+<ellipse cx="200" cy="152" rx="112" ry="52" fill="${RED}" opacity="0.2" filter="HALO"/>
+<g fill="#120a0d" stroke="${AMBER}" stroke-width="1.8" filter="GLOW">
+  <ellipse cx="114" cy="172" rx="44" ry="50"/><ellipse cx="114" cy="172" rx="28" ry="32" fill="none" stroke-opacity="0.5"/>
+  <ellipse cx="286" cy="172" rx="44" ry="50"/><ellipse cx="286" cy="172" rx="28" ry="32" fill="none" stroke-opacity="0.5"/>
+</g>
+<path d="M200 108 c14 22 14 40 0 54 c-14 -14 -14 -32 0 -54z" fill="${RED}" filter="GLOW"/>
+<path d="M150 226 C178 210 222 210 250 226" fill="none" stroke="${PINK}" stroke-width="2" filter="GLOW"/>`;
+
+  // Cap. 6 — a cama do inimigo: janela alta virada à curva do Douro e lençóis
+  scenes["vc-bed"] = () => `
+${stars(73, 45)}
+<path d="M116 178 V74 a84 56 0 0 1 168 0 V178z" fill="#070914" stroke="${VIOLET}" stroke-width="2" filter="GLOW"/>
+<path d="M118 144 Q168 128 200 144 T282 140" fill="none" stroke="${CYAN}" stroke-opacity="0.45" stroke-width="1.6"/>
+<ellipse cx="200" cy="202" rx="132" ry="36" fill="${PINK}" opacity="0.18" filter="HALO"/>
+<path d="M20 210 C86 176 154 228 222 196 S332 174 384 208" fill="none" stroke="${PINK}" stroke-width="2.6" filter="GLOW"/>
+<path d="M20 224 C86 190 154 242 222 210 S332 188 384 222" fill="none" stroke="${RED}" stroke-opacity="0.65" stroke-width="1.5"/>`;
+
+  // Cap. 7 — guia de carga rasgada de 2011 e silhueta do cais no nevoeiro
+  scenes["vc-pier"] = () => `
+<g transform="translate(76 48) rotate(-6)">
+  <path d="M0 0 H108 L96 42 L112 88 L98 136 H0 Z" fill="#120d16" stroke="${INK}" stroke-opacity="0.6" stroke-width="1.6"/>
+  <line x1="18" y1="32" x2="84" y2="32" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+  <line x1="18" y1="54" x2="78" y2="54" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+  <text x="20" y="106" font-family="'Space Mono', monospace" font-size="13" letter-spacing="2" fill="${RED}" filter="GLOW">2011</text>
+</g>
+<g transform="translate(204 54) rotate(5)">
+  <path d="M12 0 H116 V136 H2 L16 88 L0 42 Z" fill="#120d16" stroke="${PINK}" stroke-width="1.8" filter="GLOW"/>
+  <line x1="28" y1="36" x2="96" y2="36" stroke="${INK}" stroke-opacity="0.35" stroke-width="1.4"/>
+  <text x="30" y="104" font-family="'Space Mono', monospace" font-size="12" letter-spacing="2" fill="${AMBER}" filter="GLOW">G.V.</text>
+</g>
+<g stroke="${CYAN}" stroke-opacity="0.3" fill="none">
+  <path d="M0 218 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0"/>
+</g>`;
+
+  // Cap. 8 — barco escuro no cais privado sob o nevoeiro e chuva
+  scenes["vc-storm"] = () => `
+${rain(83, 75, INK, 0.16)}
+<path d="M0 166 H142 V182 H0z" fill="#0b0910" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.4"/>
+<path d="M158 176 L192 146 H318 L342 176 Q250 192 158 176z" fill="#07060b" stroke="${PINK}" stroke-width="2" filter="GLOW"/>
+<circle cx="176" cy="166" r="4" fill="${AMBER}" filter="GLOW"/>
+<ellipse cx="176" cy="166" rx="26" ry="14" fill="${AMBER}" opacity="0.22" filter="HALO"/>
+<g stroke="${CYAN}" stroke-opacity="0.4" fill="none" filter="GLOW">
+  <path d="M0 202 q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="1.5"/>
+  <path d="M0 222 q28 -5 56 0 t56 0 t56 0 t56 0 t56 0 t56 0 t64 0" stroke-width="1.1"/>
+</g>`;
+
+  // Cap. 9 — o rio negro na Foz do Tua: adega velha, jato de água e sirenes sobre o rio
+  scenes["vc-river"] = () => `
+<ellipse cx="96" cy="164" rx="88" ry="44" fill="${CYAN}" opacity="0.24" filter="HALO"/>
+<ellipse cx="304" cy="164" rx="88" ry="44" fill="${RED}" opacity="0.24" filter="HALO"/>
+<path d="M88 184 V102 L200 72 L312 102 V184z" fill="#09070d" stroke="${INK}" stroke-opacity="0.4" stroke-width="1.5"/>
+<path d="M148 164 Q200 112 268 156" fill="none" stroke="${CYAN}" stroke-width="3" filter="GLOW"/>
+<path d="M154 170 Q204 126 262 162" fill="none" stroke="${INK}" stroke-opacity="0.6" stroke-width="1.2"/>
+<g stroke="${CYAN}" stroke-opacity="0.42" fill="none">
+  ${[198,214,230].map((y,i) => `<path d="M0 ${y} q30 -6 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke-width="${1.5 - i*0.3}"/>`).join("")}
+</g>`;
+
+  // Cap. 10 — o vinho novo: contrato a arder na lareira e duas taças lado a lado
+  scenes["vc-hearth"] = () => `
+<ellipse cx="200" cy="186" rx="124" ry="52" fill="${AMBER}" opacity="0.26" filter="HALO"/>
+<path d="M116 250 V120 a84 72 0 0 1 168 0 V250z" fill="#070509" stroke="${AMBER}" stroke-opacity="0.6" stroke-width="1.8"/>
+<g filter="GLOW">
+  <path d="M174 246 c-10 -28 10 -42 6 -72 c18 18 20 36 14 52 c8 -12 12 -26 6 -40 c22 22 26 44 18 60z" fill="${AMBER}"/>
+  <path d="M210 246 c-8 -22 8 -32 4 -52 c14 14 16 28 12 38 c14 12 16 28 10 38z" fill="${RED}"/>
+</g>
+<g transform="translate(178 148) rotate(-14)">
+  <rect x="0" y="0" width="44" height="32" fill="#1b1114" stroke="${GOLD}" stroke-width="1.6" filter="GLOW"/>
+</g>
+<g fill="${GOLD}" filter="GLOW">${[[188,108],[212,92],[198,74],[224,116]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="1.8"/>`).join("")}</g>
+<g fill="none" stroke="${PINK}" stroke-width="1.8" filter="GLOW">
+  <path d="M48 168 c0 18 10 26 16 26 s16 -8 16 -26 z M64 194 v38 M50 232 h28"/>
+  <path d="M320 168 c0 18 10 26 16 26 s16 -8 16 -26 z M336 194 v38 M322 232 h28"/>
+</g>`;
+
   const palettes = {
     storm: ["#100a16", "#040306"],
     door: ["#120a14", "#050307"], key: ["#140d08", "#050305"], mask: ["#160813", "#040305"],
@@ -748,7 +892,18 @@ ${rain(67, 85, INK, 0.18)}
     "cf-cellar": ["#110a14", "#040206"],
     "cf-key": ["#15090e", "#040205"],
     "cf-tunnel": ["#0a0f1c", "#030408"],
-    "cf-sunlight": ["#1a120b", "#050304"]
+    "cf-sunlight": ["#1a120b", "#050304"],
+    "vc-ash": ["#1c0808", "#060203"],
+    "vc-douro": ["#120917", "#040308"],
+    "vc-ring": ["#160d12", "#050205"],
+    "vc-table": ["#140812", "#040206"],
+    "vc-vines": ["#0a101a", "#030408"],
+    "vc-cellar": ["#18080e", "#050204"],
+    "vc-bed": ["#160814", "#040206"],
+    "vc-pier": ["#110b16", "#040307"],
+    "vc-storm": ["#090e1a", "#030408"],
+    "vc-river": ["#0b0e1c", "#040308"],
+    "vc-hearth": ["#1a0b09", "#050203"]
   };
 
   window.renderArt = function (key) {
